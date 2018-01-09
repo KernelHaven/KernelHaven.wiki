@@ -27,7 +27,8 @@ WIKIDOC CONFIG -->
 	h1 { page-break-before: always; font-size: 26.6px; }
 	h2 { margin-top: 3ex; font-size: 20px; }
 	h3 { margin-top: 3ex; 13.3px}
-
+	p {text-align: justify }
+    code {font-size: 12pt}
 	.breakbefore { page-break-before: always; }
 	.wiki_only { display: none; }
   </STYLE>
@@ -119,9 +120,9 @@ WIKIDOC TOCXSL -->
 <h1>Introduction</h1>
 WIKIDOC PDFONLY -->
 
-This documentation provides information on the KernelHaven infrastructure. 
+This documentation provides information on the KernelHaven infrastructure.
 
-KernelHaven offers a generic infrastructure for performing different analyses on product lines. Alongside the main infrastrucure, a selection of plugins exist for this infrastructure.
+KernelHaven offers a generic infrastructure for performing different analyses on product lines. Alongside the main infrastrucure, a selection of plugins exists for this infrastructure.
 
 
 [![KernelHaven Demo](http://img.youtube.com/vi/IbNc-H1NoZU/0.jpg)](http://www.youtube.com/watch?v=IbNc-H1NoZU)
