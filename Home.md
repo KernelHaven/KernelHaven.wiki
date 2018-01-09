@@ -125,5 +125,5 @@ KernelHaven offers a generic infrastructure for performing different analyses on
 
 
 [![KernelHaven Demo](http://img.youtube.com/vi/IbNc-H1NoZU/0.jpg)](http://www.youtube.com/watch?v=IbNc-H1NoZU)
-
-*http://www.youtube.com/watch?v=IbNc-H1NoZU*
+<!-- WIKIDOC PDFONLY
+*http://www.youtube.com/watch?v=IbNc-H1NoZU* -->
