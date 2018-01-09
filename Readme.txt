@@ -1,0 +1,34 @@
+How to write in the wiki
+------------------------
+
+You can treat this repo as you would do with any other github-wiki with the only
+exception being the handling of headings for generated pdfs.
+
+Github uses the filename of the md-file for the main heading of each section in the wiki.
+To ensure the same thing happens in the gererated pdf, include the following at the 
+beginning of each md-file:
+
+<!-- WIKIDOC PDFONLY
+<h1>###_WIKIDOC_TITLE_###</h1>
+WIKIDOC PDFONLY -->
+
+If you want to deviate from using filenames as the title for the pdf, you can replace
+###_WIKIDOC_TITLE_### with the desired heading-text.
+
+How to generate a pdf from this wiki
+------------------------------------
+
+Prerequisites for Linux: python, pandoc, zlib, fontconfig, freetype, libX11, libXext, libXrender
+Prerequisites for macOs: python, pandoc
+
+1. Clone the repo locally on your machine.
+
+2. Change working directory to the root folder of the repository with "cd"
+
+3a. for Linux issue the following command:
+    python wikidoc.py ./wkhtmltox-linux/bin/wkhtmltopdf ./
+
+3b. for macOs you need to provide the complete path to wkhtmltopdf. In my case I would
+    use the following command for execution:
+    python wikidoc.py /Users/moritz/Desktop/git/kernelhaven-wiki/wkhtmltox-macos/bin/wkhtmltopdf ./
+    
