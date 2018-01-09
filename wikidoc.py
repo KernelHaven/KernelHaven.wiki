@@ -200,7 +200,7 @@ files = sorted(getFilesInDirectory(pathWiki), key=lambda s: s.lower())
 
 # Append all other files, except Home.md
 for file in files:
-	if file.endswith(".md") and not file == "Home.md":
+	if file.endswith(".md") and not file == "Home.md" and not file == "_Sidebar.md":
 		html.append(parseFile(pathWiki, file))
 
 
