@@ -4,7 +4,7 @@ WIKIDOC PDFONLY -->
 
 The following sections introduce some commonly used analysis plug-ins for KernelHaven. They mostly focus on the Linux Kernel and similar product lines.
 
-### u4.1 UnDeadAnalyzer
+### 4.1 UnDeadAnalyzer
 
 Analysis for finding dead code and unused variability variables.
 
@@ -27,7 +27,7 @@ Set ```analysis.class``` to ```net.ssehub.kernel_haven.default_analyses.DeadCode
 In addition to the default ones, this extractor has the following configuration options in the KernelHaven properties:
 - ```analysis.missing.type```: Sets the type of missing analysis. ```D``` for "defined but not used", ```U``` for “used but not defined”.  Not case sensitive. Default is ```D```.
 
-### u4.2 FeatureEffectAnalysis
+### 4.2 FeatureEffectAnalysis
 Analysis for calculating feature effects.
 
 **Capabilities**
