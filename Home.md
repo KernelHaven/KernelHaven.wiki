@@ -43,7 +43,7 @@ WIKIDOC HTMLFOOT -->
 <!-- the following WIKIDOC comments are optional -->
 
 <!-- WIKIDOC COVER
-<div class='covertitle'><b>Example</b> Documentation<br><span class='generated'>generated from github wiki: ###_WIKIDOC_GENDATE_###</span></div>
+<div class='covertitle'><b>KernelHaven</b> Documentation<br><span class='generated'>generated from github wiki: ###_WIKIDOC_GENDATE_###</span></div>
 WIKIDOC COVER -->
 
 <!-- WIKIDOC TOCXSL
@@ -119,11 +119,6 @@ WIKIDOC TOCXSL -->
 <h1>###_WIKIDOC_TITLE_###</h1>
 WIKIDOC PDFONLY -->
 
-Only this text is shown on the wiki homepage. Since the title of this wiki file (Home) is not
-part of the file itself (the github wiki generates it from the filename), it would be missing in the
-pdf. To overcome this, the WIKIDOC PDFONLY comment can be used: The content of this comment
-is actually rendered in the PDF and the placeholder ###_WIKIDOC_TITLE_### is replaced by a title
-generated from the filename in the same way the github wiki is doing it. However, you are free to
-choose a different name for the pdf and/or a different header-level (h2, h3 ...), or leave it out completely.
+This documentation provides information on the KernelHaven infrastructure. 
 
-The WIKIDOC PDFONLY comment can be used in all wiki files, not just the wiki home file.
+KernelHaven offers a generic infrastructure for performing different analyses on product lines. Alongside the main infrastrucure, a selection of plugins exist for this infrastructure.
