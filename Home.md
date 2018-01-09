@@ -116,7 +116,7 @@ WIKIDOC TOCXSL -->
 <!-- end of wikidoc config section -->
 
 <!-- WIKIDOC PDFONLY
-<h1>###_WIKIDOC_TITLE_###</h1>
+<h1>Introduction</h1>
 WIKIDOC PDFONLY -->
 
 This documentation provides information on the KernelHaven infrastructure. 
