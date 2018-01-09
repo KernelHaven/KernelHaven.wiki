@@ -28,7 +28,5 @@ Prerequisites for macOs: python, pandoc
 3a. for Linux issue the following command:
     python wikidoc.py ./wkhtmltox-linux/bin/wkhtmltopdf ./
 
-3b. for macOs you need to provide the complete path to wkhtmltopdf. In my case I would
-    use the following command for execution:
-    python wikidoc.py /Users/moritz/Desktop/git/kernelhaven-wiki/wkhtmltox-macos/bin/wkhtmltopdf ./
-    
+3b. for macOs issue the following command:
+    python wikidoc.py ./wkhtmltox-macos/bin/wkhtmltopdf ./
