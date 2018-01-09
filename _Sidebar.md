@@ -1,7 +1,7 @@
 * [Developer Documentation](d-Developer-Documentation.md)
+* [User Documentation](u-User-Documentation.md)
   * [u1 Concept](u1-Concept.md)
   * [u2 Setup and Execution](u2-Setup-and-Execution.md)
   * [u3 Extractors](u3-Extractors.md)
   * [u4 Analyses](u4-Analyses.md)
   * [u5 Utilities](u5-Utilities.md)
-* [User Documentation](u-User-Documentation.md)
