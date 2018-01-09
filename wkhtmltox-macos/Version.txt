@@ -1,0 +1,1 @@
+Version 0.12.3 - not using 0.12.4 because of regression bug on macOS
