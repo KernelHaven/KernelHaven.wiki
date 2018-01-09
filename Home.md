@@ -122,3 +122,8 @@ WIKIDOC PDFONLY -->
 This documentation provides information on the KernelHaven infrastructure. 
 
 KernelHaven offers a generic infrastructure for performing different analyses on product lines. Alongside the main infrastrucure, a selection of plugins exist for this infrastructure.
+
+
+[![KernelHaven Demo](http://img.youtube.com/vi/IbNc-H1NoZU/0.jpg)](http://www.youtube.com/watch?v=IbNc-H1NoZU)
+
+*http://www.youtube.com/watch?v=IbNc-H1NoZU*
