@@ -7,11 +7,13 @@ The following sections introduce some utility plug-ins for KernelHaven. These ar
 ### u5.1 CnfUtils
 Utilities for converting Boolean formulas to CNF (conjunctive normal form) and solving them via SAT-solvers.
 
-**++ Usage ++**
+**Usage**
+
 Place ```cnfuitls.jar``` in the plugins folder to make it available for other plug-ins.
 
 ### u5.2 IOUtils
 Utilities for reading and writing CSV and Excel (```.xls```) files.
-**++ Usage ++**
-Place ```ioutils.jar``` in the plugins folder to make it available for other plug-ins.
 
+**Usage**
+
+Place ```ioutils.jar``` in the plugins folder to make it available for other plug-ins.
