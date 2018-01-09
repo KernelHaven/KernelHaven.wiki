@@ -6,7 +6,7 @@
 --margin-bottom 2cm
 --margin-right 2cm
 --footer-font-name Verdana
---footer-font-size 6
+--footer-font-size 12
 --footer-spacing 10
 --footer-right [page]
 WIKIDOC CONFIG -->
@@ -99,7 +99,7 @@ WIKIDOC COVER -->
             <xsl:if test="@backLink">
               <xsl:attribute name="name"><xsl:value-of select="@backLink"/></xsl:attribute>
             </xsl:if>
-            <xsl:value-of select="@title" /> 
+            <xsl:value-of select="@title" />
           </a>
           <span> <xsl:value-of select="@page" /> </span>
         </div>
@@ -125,5 +125,5 @@ KernelHaven offers a generic infrastructure for performing different analyses on
 
 
 [![KernelHaven Demo](http://img.youtube.com/vi/IbNc-H1NoZU/0.jpg)](http://www.youtube.com/watch?v=IbNc-H1NoZU)
-<!-- WIKIDOC PDFONLY
-*http://www.youtube.com/watch?v=IbNc-H1NoZU* -->
+
+*http://www.youtube.com/watch?v=IbNc-H1NoZU*
