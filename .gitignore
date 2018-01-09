@@ -1,3 +1,4 @@
 #Ignore build artifacts 
 documentation.pdf
 wikidoc.html
+generated-images/
