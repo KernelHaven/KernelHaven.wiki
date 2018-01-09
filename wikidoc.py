@@ -20,7 +20,7 @@
 #                                                                            #
 ##############################################################################
 
-import sys, string, os, time, subprocess, re
+import sys, string, os, time, subprocess, re, os.path
 
 def getFilesInDirectory(dir, FailOnError = True):
 	if os.path.exists(dir):
@@ -193,21 +193,23 @@ html.append(wikidocConfig["HEAD"])
 # Append Home.md
 html.append(parseFile(pathWiki, "Home.md"))
 
-# Read entries in sidebar file to determine the ordering of chapters for the compiled 
-# pdf-document
-with open('_Sidebar.md', 'r') as myfile:
-    sidebarContent=myfile.read().replace('\n', '')
+if os.path.exists('_Sidebar.md'):
+    # Read entries in sidebar file to determine the ordering of chapters for the compiled 
+    # pdf-document
+    with open('_Sidebar.md', 'r') as myfile:
+        sidebarContent=myfile.read().replace('\n', '')
 
-sidebarEntries = re.findall("\((.*?)\)", sidebarContent)
+    sidebarEntries = re.findall("\((.*?)\)", sidebarContent)
 
-# make a list of the markdown-files referenced from the sidebar
-files = []
-for entry in sidebarEntries:
-    if entry.endswith(".md"):
-	    files.append(entry)
-    else:
-        files.append(entry + ".md")
-
+    # make a list of the markdown-files referenced from the sidebar
+    files = []
+    for entry in sidebarEntries:
+        if entry.endswith(".md"):
+	        files.append(entry)
+        else:
+            files.append(entry + ".md")
+else:
+    files = sorted(getFilesInDirectory(pathWiki), key=lambda s: s.lower())
 
 # Append all other files to the document except Home.md
 for file in files:
