@@ -20,7 +20,13 @@ How to generate a pdf from this wiki
 
 Prerequisites for Linux: python2, pandoc, zlib, fontconfig, freetype, libX11, libXext, libXrender
 Prerequisites for macOs: python2, pandoc
+                         you can use homebrew https://brew.sh as a  package manager to 
+                         install the required packages easily on macOs.
+                         python2 is already included by default current macOs-versions.
 Prerequisites for Windows: python2, pandoc
+                           you can use chocolatey https://chocolatey.org/install as a 
+                           package manager to install the required packages easily on 
+                           windows
 
 1. Clone the repo locally on your machine.
 
@@ -34,3 +40,4 @@ Prerequisites for Windows: python2, pandoc
 
 3c. for windows issue the following command:
     python wikidoc.py ./wkhtmltox-windows/bin/wkhtmltopdf.exe ./
+    
