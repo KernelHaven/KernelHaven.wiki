@@ -1,4 +1,7 @@
-#Ignore build artifacts 
+# Ignore build artifacts 
 documentation.pdf
 wikidoc.html
 generated-images/
+
+# Ignore IDE-files
+.idea
