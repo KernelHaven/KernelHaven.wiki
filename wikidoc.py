@@ -259,7 +259,6 @@ if (tempfiles["toc"]):
     cmd = cmd + "toc --xsl-style-sheet " + tempfiles["toc"] + " "
 cmd = cmd + keepfiles["main"] + " " + pathWiki + wikidocConfig["filename"]
 
-print 'Converting to pdf using command ' + cmd
 # Convert HTML to PDF
 try:
     subprocess.call(cmd, shell=True)
