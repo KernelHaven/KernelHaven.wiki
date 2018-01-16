@@ -15,7 +15,7 @@ WIKIDOC PDFONLY -->
 ```
 
 If you want to deviate from using filenames as the title for the pdf, you can replace
-###_WIKIDOC_TITLE_### with the desired heading-text.
+```###_WIKIDOC_TITLE_###``` with the desired heading-text.
 
 Furthermore subsequent headings within a single markdown file defined by the markdown syntax must also be consistent with the h* definition as described above:
 
