@@ -6,5 +6,5 @@
   * [4 Analyses](4-Analyses)
   * [5 Utilities](5-Utilities)
 * [Developer Documentation](Developer-Documentation)
-  * [Writing Documentation](Writing-Documentation)
   * [Overview and Capabilities](Overview-and-Capabilities)
+  * [Writing Documentation](Writing-Documentation)
