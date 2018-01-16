@@ -1,4 +1,6 @@
-### Writing Documentation
+<!-- WIKIDOC PDFONLY
+<h2>###_WIKIDOC_TITLE_###</h2>
+WIKIDOC PDFONLY -->
 
 For the most part, you can treat the KernelHaven-Wiki as you would do with any other github-wiki with the only exception being the handling of headings.
 
@@ -25,8 +27,7 @@ Furthermore subsequent headings within a single markdown file defined by the mar
 
 Do not forget to add a markdown-file to the ```_Sidebar.md``` as soon as you want to include it in the documentation. This file serves as a Table of Contents when viewing the wiki online and is used for ordering the markdown-files when creating a pdf from the wiki.
 
-How to generate a pdf from this wiki
-------------------------------------
+### How to generate a pdf from the KernelHaven-Wiki
 
 ```
 Prerequisites for Linux  : python2, pandoc, zlib, fontconfig, freetype, libX11, libXext, libXrender
