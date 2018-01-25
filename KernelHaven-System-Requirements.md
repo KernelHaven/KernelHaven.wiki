@@ -1,3 +1,7 @@
+<!-- WIKIDOC PDFONLY
+<h2>###_WIKIDOC_TITLE_###</h2>
+WIKIDOC PDFONLY -->
+
 It is hard to pin down exact numbers for the requirements of KernelHaven as those depend on the plugins and complexity of the analysis in question.
 
 The most limiting factor is the amount of RAM.
