@@ -10,7 +10,6 @@ The most limiting factor is the amount of available system memory. The following
 
 - successful:
   - Ubuntu 16.04 Virtual Machine, 1-CPU-Core, 4GB RAM
-  - Docker on Ubuntu 16.04 Virtual Machine Host, 1-CPU-Core, 4GB RAM
 
 ***
 
@@ -20,9 +19,7 @@ The most limiting factor is the amount of available system memory. The following
 
 - failed because of "Exception in thread "main" java.lang.OutOfMemoryError: Java heap space": 
   - Ubuntu 16.04 Virtual Machine, 1-CPU-Core, 4GB RAM
-  - Docker on Ubuntu 16.04 Virtual Machine Host, 1-CPU-Core, 4GB RAM
 
 - successful:
   - Ubuntu 16.04 Virtual Machine, 1-CPU-Core, 12GB RAM
-  - Docker Container on Ubuntu 16.04 Virtual Machine Host, 1-CPU-Core, 12GB RAM
 
