@@ -10,6 +10,8 @@ The most limiting factor is the amount of available system memory. The following
 
 - successful:
   - Ubuntu 16.04 Virtual Machine, 1 CPU-Core, 4GB RAM
+  - Docker-Container on macOS 10.13.2, 2 CPU-Cores, 8GB RAM
+  - Ubuntu 16.04 Virtual Machine, 1 CPU-Core, 12GB RAM
 
 ***
 
@@ -21,5 +23,5 @@ The most limiting factor is the amount of available system memory. The following
   - Ubuntu 16.04 Virtual Machine, 1 CPU-Core, 4GB RAM
 
 - successful:
-  - Docker-Container [moritzf/kernelhaven:latest](https://hub.docker.com/r/moritzf/kernelhaven/) on macOS 10.13.2, 2 CPU-Cores, 8GB RAM
+  - Docker-Container on macOS 10.13.2, 2 CPU-Cores, 8GB RAM
   - Ubuntu 16.04 Virtual Machine, 1 CPU-Core, 12GB RAM
