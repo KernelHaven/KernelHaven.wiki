@@ -1,0 +1,28 @@
+It is hard to pin down exact numbers for the requirements of KernelHaven as those hugely depend on the plugins and complexity of the analysis in question.
+
+The most limiting factor is the amount of available system memory. The following examples should give you a rough idea of the restrictions that come with a lower amount of system memory.
+
+***
+
+**Extraction of CodeModel on the Kernel-Folder of the Linux Kernel (linux-4.14.14)**
+
+*using UndertakerExtractor*
+
+- successful:
+  - Ubuntu 16.04 Virtual Machine, 1-CPU-Core, 4GB RAM
+  - Docker on Ubuntu 16.04 Virtual Machine Host, 1-CPU-Core, 4GB RAM
+
+***
+
+**Dead Code Analysis on the Kernel-Folder of the Linux Kernel (linux-4.14.14)**
+
+*using UndertakerExtractor, KbuildMinerExtractor, KconfigReaderExtractor*
+
+- failed because of "Exception in thread "main" java.lang.OutOfMemoryError: Java heap space": 
+  - Ubuntu 16.04 Virtual Machine, 1-CPU-Core, 4GB RAM
+  - Docker on Ubuntu 16.04 Virtual Machine Host, 1-CPU-Core, 4GB RAM
+
+- successful:
+  - Ubuntu 16.04 Virtual Machine, 1-CPU-Core, 12GB RAM
+  - Docker Container on Ubuntu 16.04 Virtual Machine Host, 1-CPU-Core, 12GB RAM
+
