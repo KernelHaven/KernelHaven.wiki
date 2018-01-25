@@ -9,7 +9,7 @@ The most limiting factor is the amount of available system memory. The following
 *using UndertakerExtractor*
 
 - successful:
-  - Ubuntu 16.04 Virtual Machine, 1-CPU-Core, 4GB RAM
+  - Ubuntu 16.04 Virtual Machine, 1 CPU-Core, 4GB RAM
 
 ***
 
@@ -18,8 +18,8 @@ The most limiting factor is the amount of available system memory. The following
 *using UndertakerExtractor, KbuildMinerExtractor, KconfigReaderExtractor*
 
 - failed because of "Exception in thread "main" java.lang.OutOfMemoryError: Java heap space": 
-  - Ubuntu 16.04 Virtual Machine, 1-CPU-Core, 4GB RAM
+  - Ubuntu 16.04 Virtual Machine, 1 CPU-Core, 4GB RAM
 
 - successful:
-  - Ubuntu 16.04 Virtual Machine, 1-CPU-Core, 12GB RAM
-
+  - Docker-Container [moritzf/kernelhaven:latest](https://hub.docker.com/r/moritzf/kernelhaven/) on macOS 10.13.2, 2 CPU-Cores, 8GB RAM
+  - Ubuntu 16.04 Virtual Machine, 1 CPU-Core, 12GB RAM
