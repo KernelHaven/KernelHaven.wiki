@@ -21,6 +21,7 @@ The most limiting factor is the amount of available system memory. The following
 
 - failed because of "Exception in thread "main" java.lang.OutOfMemoryError: Java heap space": 
   - Ubuntu 16.04 Virtual Machine, 1 CPU-Core, 4GB RAM
+  - Docker-Container on macOS 10.13.2, 2 CPU-Cores, 4GB RAM
 
 - successful:
   - Docker-Container on macOS 10.13.2, 2 CPU-Cores, 8GB RAM
