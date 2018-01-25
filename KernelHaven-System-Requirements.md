@@ -2,7 +2,7 @@ It is hard to pin down exact numbers for the requirements of KernelHaven as thos
 
 The most limiting factor is the amount of RAM.
 
-The following examples should give you a rough idea of the restrictions that come with a lower amount of system memory.
+The following examples should give you a rough idea of the restrictions:
 
 ***
 
