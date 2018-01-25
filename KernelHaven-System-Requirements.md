@@ -1,6 +1,8 @@
-It is hard to pin down exact numbers for the requirements of KernelHaven as those hugely depend on the plugins and complexity of the analysis in question.
+It is hard to pin down exact numbers for the requirements of KernelHaven as those depend on the plugins and complexity of the analysis in question.
 
-The most limiting factor is the amount of available system memory. The following examples should give you a rough idea of the restrictions that come with a lower amount of system memory.
+The most limiting factor is the amount of RAM.
+
+The following examples should give you a rough idea of the restrictions that come with a lower amount of system memory.
 
 ***
 
