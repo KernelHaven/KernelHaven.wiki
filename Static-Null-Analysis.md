@@ -147,3 +147,32 @@ The `notNull()` method returns the same value that is passed to it, but with a @
 ```
 
 If in this example the `notNull()` call would be in the `return s` line, then other potential null errors would not be caught by the static analysis.
+
+## Enabling Static Analysis
+
+To enable the static analysis in an Eclipse project, open `.settings/org.eclipse.jdt.core.prefs` and add the following lines:
+```Properties
+org.eclipse.jdt.core.compiler.annotation.inheritNullAnnotations=enabled
+org.eclipse.jdt.core.compiler.annotation.missingNonNullByDefaultAnnotation=ignore
+org.eclipse.jdt.core.compiler.annotation.nonnull=net.ssehub.kernel_haven.util.null_checks.NonNull
+org.eclipse.jdt.core.compiler.annotation.nonnull.secondary=
+org.eclipse.jdt.core.compiler.annotation.nonnullbydefault=net.ssehub.kernel_haven.util.null_checks.NonNullByDefault
+org.eclipse.jdt.core.compiler.annotation.nonnullbydefault.secondary=
+org.eclipse.jdt.core.compiler.annotation.nullable=net.ssehub.kernel_haven.util.null_checks.Nullable
+org.eclipse.jdt.core.compiler.annotation.nullable.secondary=
+org.eclipse.jdt.core.compiler.annotation.nullanalysis=enabled
+org.eclipse.jdt.core.compiler.problem.includeNullInfoFromAsserts=disabled
+org.eclipse.jdt.core.compiler.problem.nonnullParameterAnnotationDropped=info
+org.eclipse.jdt.core.compiler.problem.nonnullTypeVariableFromLegacyInvocation=info
+org.eclipse.jdt.core.compiler.problem.nullAnnotationInferenceConflict=info
+org.eclipse.jdt.core.compiler.problem.nullReference=error
+org.eclipse.jdt.core.compiler.problem.nullSpecViolation=warning
+org.eclipse.jdt.core.compiler.problem.nullUncheckedConversion=info
+org.eclipse.jdt.core.compiler.problem.pessimisticNullAnalysisForFreeTypeVariables=ignore
+org.eclipse.jdt.core.compiler.problem.potentialNullReference=info
+org.eclipse.jdt.core.compiler.problem.redundantNullAnnotation=info
+org.eclipse.jdt.core.compiler.problem.redundantNullCheck=info
+org.eclipse.jdt.core.compiler.problem.syntacticNullAnalysisForFields=enabled
+```
+
+After a rebuild (Project -> Clean...) the warnings should be displayed in the "Info" level in Eclipse.
