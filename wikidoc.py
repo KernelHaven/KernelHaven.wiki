@@ -39,7 +39,7 @@ def getFilesInDirectory(dir, failOnError=True):
 
 
 def getTitleFromFilename(file):
-    base = os.path.splitext(file)[0]
+    base = os.path.split(file)[1]
     return base.replace("-", " ")
 
 
