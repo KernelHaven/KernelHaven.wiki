@@ -3,7 +3,7 @@
 WIKIDOC PDFONLY -->
 
 The following sections introduce some commonly used extractor plug-ins for KernelHaven. They mostly focus on extracting data from the Linux Kernel and similar product lines. The extractors are related to one of the three extraction pipelines:
-* [Variability Model Extractors](031-VarModel-Extractors)
+* [Variability Model Extractors](Variability-Model-Extractors)
 
 ### 3.2 KbuildMinerExtractor
 
