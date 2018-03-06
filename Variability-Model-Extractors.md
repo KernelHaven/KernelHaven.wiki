@@ -49,3 +49,25 @@ Requires the following configuration in the KernelHaven properties:
 In addition to the default ones, this extractor has the following configuration options in the KernelHaven properties:
 
 - ```variability.extractor.find_locations```:  If set to true, the extractor will store source locations for each variable. Those locations represent occurrences of the variable in the files that KconfigReader used for generating the variability model. Default is false.
+
+### 3.1.3 DIMACSVariabilityModelExtractor
+A variability model extractor to parse a single [DIMACS](http://www.satcompetition.org/2009/format-benchmarks2009.html) file.
+
+**Capabilities**
+
+This extractors parsed the DIMACS file and creates variables based on a provided mapping in the comments.
+
+**Usage**
+
+Requires the following configuration in the KernelHaven properties:
+```
+variability.extractor.class = net.ssehub.kernel_haven.variability_model.DIMACSVariabilityModelExtractor
+variability.input.file = <path to DIMACS file>
+```
+Expects comments in the following form (elements separated by white spaces, elements after the 4th index are ignored):
+
+```c <number of the variable in DIMACS> <Name of the variable> <Optional type definition> ...```
+
+**Dependencies**
+
+None
