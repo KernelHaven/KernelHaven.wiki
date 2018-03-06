@@ -28,27 +28,23 @@ WIKIDOC CONFIG -->
 	h2 { margin-top: 3ex; font-size: 20px; }
 	h3 { margin-top: 3ex; 13.3px}
 	p {text-align: justify }
-	pre { 
+   code {
            background-color: lightgrey;
-           width:100%;
            position: relative;
+           font-size:12px
            display: inline-block;
-           padding: 5px;
-           height: auto;}
-    code {
-           background-color: lightgrey;
-           position: relative;
            padding: 1px;
-           display: inline-block;
            height: auto;
     }
 	.breakbefore { page-break-before: always; }
 	.wiki_only { display: none; }
-    pre {
-       margin-top:0;
-       margin-bottom:0;
-       font-family:"SFMono-Regular",Consolas,"Liberation Mono",Menlo,Courier,monospace;
-       font-size:12px
+	pre { 
+           background-color: lightgrey;
+           font-family:"SFMono-Regular",Consolas,"Liberation Mono",Menlo,Courier,monospace;
+           font-size:12px;
+           padding: 5px;
+           height: auto;
+           width:100%;
     }
   </STYLE>
  </head>
