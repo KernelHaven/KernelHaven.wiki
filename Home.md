@@ -18,6 +18,7 @@ WIKIDOC CONFIG -->
 	html { font-family: Verdana, Geneva, sans-serif; font-size: 13px; }
 	.covertitle { padding-top: 40%; text-align: right; font-size: 40px; }
 	.generated { font-size: 12px; }
+        .breakbefore { page-break-before: always; }
 
 	table { border-collapse: collapse;  margin: 1em auto 1em auto; width: 90%; border: 1px solid #ccc; }
 	tr td:first-child { border-right: 1px solid #ccc; width: 2.5cm !important;  }
@@ -31,6 +32,47 @@ WIKIDOC CONFIG -->
     code {font-size: 12pt}
 	.breakbefore { page-break-before: always; }
 	.wiki_only { display: none; }
+.CodeMirror {
+ font-family:monospace;
+ height:300px;
+ color:black;
+ direction:ltr
+}
+.CodeMirror-lines {
+ padding:4px 0
+}
+.CodeMirror pre {
+ padding:0 4px
+}
+.CodeMirror-scrollbar-filler,.CodeMirror-gutter-filler {
+ background-color:white
+}
+.CodeMirror-gutters {
+ border-right:1px solid #ddd;
+ background-color:#f7f7f7;
+ white-space:nowrap
+}
+.CodeMirror-linenumber {
+ padding:0 3px 0 5px;
+ min-width:20px;
+ text-align:right;
+ color:#999;
+ white-space:nowrap
+}
+.CodeMirror-guttermarker {
+ color:black
+}
+.CodeMirror-guttermarker-subtle {
+ color:#999
+}
+.CodeMirror-cursor {
+ border-left:1px solid black;
+ border-right:none;
+ width:0
+}
+.CodeMirror div.CodeMirror-secondarycursor {
+ border-left:1px solid silver
+}
   </STYLE>
  </head>
  <body>
