@@ -30,6 +30,7 @@ WIKIDOC CONFIG -->
 	p {text-align: justify }
    code {
            background-color: lightgrey;
+           font-family: monospace !important;
            position: relative;
            display: inline-block;
            padding: 1px;
