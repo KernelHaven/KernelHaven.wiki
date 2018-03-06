@@ -3,7 +3,7 @@
   * [1 Concept](1-Concept)
   * [2 Setup and Execution](2-Setup-and-Execution)
   * [3 Extractors](3-Extractors)
-    * [3.1 Variability Model Extractors](031-VarModel-Extractors)
+    * [3.1 Variability Model Extractors](Variability-Model-Extractors)
   * [4 Analyses](4-Analyses)
   * [5 Utilities](5-Utilities)
 * [Developer Documentation](Developer-Documentation)
