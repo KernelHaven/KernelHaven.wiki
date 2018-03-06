@@ -5,6 +5,7 @@
   * [3 Extractors](3-Extractors)
     * [3.1 Variability Model Extractors](Variability-Model-Extractors)
     * [3.2 Build Model Extractors](3.2-Build-Model-Extractors)
+    * [3.3 Code Extractors](3.3-Code-Model-Extractors)
   * [4 Analyses](4-Analyses)
   * [5 Utilities](5-Utilities)
 * [Developer Documentation](Developer-Documentation)
