@@ -18,7 +18,6 @@ WIKIDOC CONFIG -->
 	html { font-family: Verdana, Geneva, sans-serif; font-size: 13px; }
 	.covertitle { padding-top: 40%; text-align: right; font-size: 40px; }
 	.generated { font-size: 12px; }
-        .breakbefore { page-break-before: always; }
 
 	table { border-collapse: collapse;  margin: 1em auto 1em auto; width: 90%; border: 1px solid #ccc; }
 	tr td:first-child { border-right: 1px solid #ccc; width: 2.5cm !important;  }
@@ -26,52 +25,143 @@ WIKIDOC CONFIG -->
 	table td { font-family: Verdana,Geneva,sans-serif; font-size: 8pt; vertical-align: top; padding: 5px; }
 
 	h1 { page-break-before: always; font-size: 26.6px; }
+.breakbefore { page-break-before: always; }
 	h2 { margin-top: 3ex; font-size: 20px; }
+.breakbefore { page-break-before: always; }
 	h3 { margin-top: 3ex; 13.3px}
 	p {text-align: justify }
     code {font-size: 12pt}
 	.breakbefore { page-break-before: always; }
 	.wiki_only { display: none; }
-.CodeMirror {
- font-family:monospace;
- height:300px;
- color:black;
- direction:ltr
+tt,code {
+ font-family:"SFMono-Regular",Consolas,"Liberation Mono",Menlo,Courier,monospace;
+ font-size:12px
 }
-.CodeMirror-lines {
- padding:4px 0
+pre {
+ margin-top:0;
+ margin-bottom:0;
+ font-family:"SFMono-Regular",Consolas,"Liberation Mono",Menlo,Courier,monospace;
+ font-size:12px
 }
-.CodeMirror pre {
- padding:0 4px
+.octicon {
+ vertical-align:text-bottom
 }
-.CodeMirror-scrollbar-filler,.CodeMirror-gutter-filler {
- background-color:white
+.Box {
+ background-color:#fff;
+ border:1px solid #d1d5da;
+ border-radius:3px
 }
-.CodeMirror-gutters {
- border-right:1px solid #ddd;
- background-color:#f7f7f7;
- white-space:nowrap
+.Box--condensed {
+ line-height:1.25
 }
-.CodeMirror-linenumber {
- padding:0 3px 0 5px;
- min-width:20px;
- text-align:right;
- color:#999;
- white-space:nowrap
+.Box--condensed .Box-header {
+ padding:8px 16px
 }
-.CodeMirror-guttermarker {
- color:black
+.Box--condensed .Box-body {
+ padding:8px 16px
 }
-.CodeMirror-guttermarker-subtle {
- color:#999
+.Box--condensed .Box-footer {
+ padding:8px 16px
 }
-.CodeMirror-cursor {
- border-left:1px solid black;
- border-right:none;
- width:0
+.Box--condensed .Box-btn-octicon.btn-octicon {
+ padding:8px 16px;
+ margin:-8px -16px;
+ line-height:1.25
 }
-.CodeMirror div.CodeMirror-secondarycursor {
- border-left:1px solid silver
+.Box--condensed .Box-row {
+ padding:8px 16px
+}
+.Box--spacious .Box-header {
+ padding:24px;
+ line-height:1.25
+}
+.Box--spacious .Box-title {
+ font-size:20px
+}
+.Box--spacious .Box-body {
+ padding:24px
+}
+.Box--spacious .Box-footer {
+ padding:24px
+}
+.Box--spacious .Box-btn-octicon.btn-octicon {
+ padding:24px;
+ margin:-24px -24px
+}
+.Box--spacious .Box-row {
+ padding:24px
+}
+.Box-header {
+ padding:16px;
+ margin:-1px -1px 0 -1px;
+ background-color:#f6f8fa;
+ border-color:#d1d5da;
+ border-style:solid;
+ border-width:1px;
+ border-top-left-radius:3px;
+ border-top-right-radius:3px
+}
+.Box-title {
+ font-size:14px;
+ font-weight:600
+}
+.Box-body {
+ padding:16px;
+ border-bottom:1px solid #e1e4e8
+}
+.Box-body:last-of-type {
+ margin-bottom:-1px;
+ border-bottom-right-radius:2px;
+ border-bottom-left-radius:2px
+}
+.Box-row {
+ padding:16px;
+ margin-top:-1px;
+ list-style-type:none;
+ border-top:1px solid #e1e4e8
+}
+.Box-row:first-of-type {
+ border-top-color:transparent;
+ border-top-left-radius:2px;
+ border-top-right-radius:2px
+}
+.Box-row:last-of-type {
+ border-bottom-right-radius:2px;
+ border-bottom-left-radius:2px
+}
+.Box-row.Box-row--unread,.Box-row.unread {
+ box-shadow:2px 0 0 #0366d6 inset
+}
+.Box-row.navigation-focus .Box-row--drag-button {
+ color:#0366d6;
+ cursor:-webkit-grab;
+ cursor:grab;
+ opacity:100
+}
+.Box-row.navigation-focus.is-dragging .Box-row--drag-button {
+ cursor:-webkit-grabbing;
+ cursor:grabbing
+}
+.Box-row.navigation-focus.sortable-chosen {
+ background-color:#fafbfc
+}
+.Box-row.navigation-focus.sortable-ghost {
+ background-color:#f6f8fa
+}
+.Box-row.navigation-focus.sortable-ghost .Box-row--drag-hide {
+ opacity:0
+}
+.Box-row--focus-gray.navigation-focus {
+ background-color:#f6f8fa
+}
+.Box-row--focus-blue.navigation-focus {
+ background-color:#f1f8ff
+}
+.Box-row--hover-gray:hover {
+ background-color:#f6f8fa
+}
+.Box-row--hover-blue:hover {
+ background-color:#f1f8ff
 }
   </STYLE>
  </head>
