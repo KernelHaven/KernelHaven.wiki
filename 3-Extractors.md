@@ -2,31 +2,8 @@
 <h2>###_WIKIDOC_TITLE_###</h2>
 WIKIDOC PDFONLY -->
 
-The following sections introduce some commonly used extractor plug-ins for KernelHaven. They mostly focus on extracting data from the Linux Kernel and similar product lines.
-
-### 3.1 KconfigReaderExtractor
-A variability model extractor for Kconfig product lines based on the KconfigReader tool.
-
-**Capabilities**
-
-This extractor reads the Kconfig model of the Linux Kernel. To do that, it has to modify the Linux source tree by calling ```make allyesconfig prepare``` on it. Be aware that this overrides any previously present ```.config``` file in the Linux source tree.
-
-**Usage**
-
-Set ```variability.extractor.class``` to ```net.ssehub.kernel_haven.kconfigreader.KconfigReaderExtractor``` in the KernelHaven properties.
-
-**Dependencies**
-
-Set variability.extractor.class to net.ssehub.kernel_haven.kconfigreader.KconfigReaderExtractor in the KernelHaven properties.
-
-- Only runs on a Linux operating system.
-- Requires a C compiler and ```make``` to be installed. On Ubuntu, just install the ```build-essential``` package via: ```sudo apt install build-essential```
-
-**Configuration**
-
-In addition to the default ones, this extractor has the following configuration options in the KernelHaven properties:
-
-- ```variability.extractor.find_locations```:  If set to true, the extractor will store source locations for each variable. Those locations represent occurrences of the variable in the files that KconfigReader used for generating the variability model. Default is false.
+The following sections introduce some commonly used extractor plug-ins for KernelHaven. They mostly focus on extracting data from the Linux Kernel and similar product lines. The extractors are related to one of the three extraction pipelines:
+* [Variability Model Extractors](031-VarModel-Extractors)
 
 ### 3.2 KbuildMinerExtractor
 
