@@ -4,27 +4,7 @@ WIKIDOC PDFONLY -->
 
 The following sections introduce some commonly used extractor plug-ins for KernelHaven. They mostly focus on extracting data from the Linux Kernel and similar product lines. The extractors are related to one of the three extraction pipelines:
 * [Variability Model Extractors](Variability-Model-Extractors)
-
-### 3.2 KbuildMinerExtractor
-
-A build model extractor for Kconfig product lines based on the KbuildMiner tool.
-
-**Capabilities**
-
-This extractor finds conditional compilation settings in the Kbuild files (```Kbuild*```, ```Makefile*```) of the Linux Kernel.
-
-**Usage**
-
-Set ```build.extractor.class``` to ```net.ssehub.kernel_haven.kbuildminer.KbuildMinerExtractor``` in the KernelHaven properties.
-
-**Dependencies**
-
-None.
-
-**Configuration**
-
-In addition to the default ones, this extractor has the following configuration options in the KernelHaven properties:
-- ```build.extracator.top_folders```: Comma-separated list of top-folders to analyze in the product line. By default, this is generated for the Linux Kernel from the ```arch``` setting as follows: ```arch/<arch>,block,crypto,drivers,firmware,fs,init,ipc,kernel,lib,mm,net,security,sound```
+* [Build Model Extractors](3.2-Build-Model-Extractors)
 
 ### 3.3 UndertakerExtractor
 A code model extractor for #ifdefs based on the Undertaker tool.
