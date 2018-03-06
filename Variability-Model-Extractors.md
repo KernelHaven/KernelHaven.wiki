@@ -40,9 +40,6 @@ Requires the following configuration in the KernelHaven properties:
 ```variability.extractor.class = net.ssehub.kernel_haven.kconfigreader.KconfigReaderExtractor```
 
 **Dependencies**
-
-Set variability.extractor.class to net.ssehub.kernel_haven.kconfigreader.KconfigReaderExtractor in the KernelHaven properties.
-
 - Only runs on a Linux operating system.
 - Requires a C compiler and ```make``` to be installed. On Ubuntu, just install the ```build-essential``` package via: ```sudo apt install build-essential```
 - [KconfigReaderExtractor](http://jenkins.sse.uni-hildesheim.de/job/KernelHaven_KconfigReaderExtractor/lastSuccessfulBuild/artifact/build/jar/KconfigReaderExtractor_withsource.jar) installed in plug-ins folder
