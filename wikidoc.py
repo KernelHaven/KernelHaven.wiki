@@ -39,8 +39,7 @@ def getFilesInDirectory(dir, failOnError=True):
 
 
 def getTitleFromFilename(file):
-    base = os.path.split(file)[1]
-    base = os.path.splitext(base)[0]
+    base = os.path.splitext(file)[0]
     return base.replace("-", " ")
 
 
@@ -217,24 +216,23 @@ if os.path.exists(pathWiki + '_Sidebar.md'):
     files = []
     for entry in sidebarEntries:
     	filename = entry
+        
         if not entry.lower().endswith(".md"):
             filename = filename + ".md"
             
-        # Only append to the list of files if an according file exists for the entry
+        # Only append to the list of files if a corresponding file exists
         if os.path.exists(pathWiki + filename):
-            files.append(pathWiki + filename)
+            files.append(filename)
         else:
             print("Ignoring _Sidebar.md-entry \"" + entry + "\"")
 else:
     print 'Using alphabetical ordering of md-files'
     files = sorted(getFilesInDirectory(pathWiki), key=lambda s: s.lower())
 
-# Append all other files to the document except Home.md and _Sidebar.md
+# Append all other files to the document except Home.md
 for file in files:
-	filename = os.path.split(file)[1]
-	
-	if file.endswith(".md") and not filename == "Home.md" and not filename == "_Sidebar.md":
-            html.append(parseFile(pathWiki, file))
+    if file.endswith(".md") and not file == "Home.md" and not file == "_Sidebar.md":
+        html.append(parseFile(pathWiki, file))
 
 # Append global foot
 html.append(wikidocConfig["FOOT"])
