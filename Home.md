@@ -31,7 +31,6 @@ WIKIDOC CONFIG -->
    code {
            background-color: lightgrey;
            position: relative;
-           font-size:12px
            display: inline-block;
            padding: 1px;
            height: auto;
@@ -40,8 +39,6 @@ WIKIDOC CONFIG -->
 	.wiki_only { display: none; }
 	pre { 
            background-color: lightgrey;
-           font-family:"SFMono-Regular",Consolas,"Liberation Mono",Menlo,Courier,monospace;
-           font-size:12px;
            padding: 5px;
            height: auto;
            width:100%;
