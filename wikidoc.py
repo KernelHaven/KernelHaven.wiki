@@ -229,10 +229,12 @@ else:
     print 'Using alphabetical ordering of md-files'
     files = sorted(getFilesInDirectory(pathWiki), key=lambda s: s.lower())
 
-# Append all other files to the document except Home.md
+# Append all other files to the document except Home.md and _Sidebar.md
 for file in files:
-    if file.endswith(".md") and not file == "Home.md" and not file == "_Sidebar.md":
-        html.append(parseFile(pathWiki, file))
+	filename = os.path.split(file)[1]
+	
+	if file.endswith(".md") and not filename.lower() == "home.md" and not filename.lower() == "_sidebar.md":
+            html.append(parseFile(pathWiki, file))
 
 # Append global foot
 html.append(wikidocConfig["FOOT"])
