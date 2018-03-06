@@ -233,7 +233,7 @@ else:
 for file in files:
 	filename = os.path.split(file)[1]
 	
-	if file.endswith(".md") and not filename.lower() == "home.md" and not filename.lower() == "_sidebar.md":
+	if file.endswith(".md") and not filename == "Home.md" and not filename == "_Sidebar.md":
             html.append(parseFile(pathWiki, file))
 
 # Append global foot
