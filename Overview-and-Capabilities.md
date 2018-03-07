@@ -91,6 +91,21 @@ The [`IFormulaVisitor`](https://github.com/KernelHaven/KernelHaven/blob/master/s
 
 The [CnfUtils plugin](https://github.com/KernelHaven/CnfUtils) contains more utilities for Boolean formulas. For example, [`LogicUtils.simplify()`](https://github.com/KernelHaven/CnfUtils/blob/master/src/net/ssehub/kernel_haven/logic_utils/LogicUtils.java) can be used to simplify a Boolean formula. An [`IFormulaToCnfConverter`](https://github.com/KernelHaven/CnfUtils/blob/master/src/net/ssehub/kernel_haven/cnf/IFormulaToCnfConverter.java) can be used to convert a Boolean formula to CNF (see also [`FormulaToCnfConverterFactory`](https://github.com/KernelHaven/CnfUtils/blob/master/src/net/ssehub/kernel_haven/cnf/FormulaToCnfConverterFactory.java); the [`SatSolver`](https://github.com/KernelHaven/CnfUtils/blob/master/src/net/ssehub/kernel_haven/cnf/SatSolver.java) can be used to solve the CNF.
 
+### Plugin Initialization
+
+Some plugins may want to initialize themselves, for example to register handlers for certain file types. KernelHaven has a mechanism to implement this: plugins can specify `loadClasses.txt` files. These files have to be accessible to the class loader (just place them together with the class files in the jar). After all plugins are loaded, the infrastructure uses the [`StaticClassLoader`](https://github.com/KernelHaven/KernelHaven/blob/master/src/net/ssehub/kernel_haven/util/StaticClassLoader.java) to search for these files and load all classes specified in them.
+
+The `loadClasses.txt` files contain one fully qualified class name per line. Empty lines (ignoring whitespace characters) and lines starting with a # are ignored. An example file could look like this:
+```
+# This file specifies that the KernelHaven infrastructure should load the
+# following classes and execute their static initialize method.
+
+some.package.Class1
+some.other.package.Class2
+```
+
+Each of these classes is loaded via `Class.forName()`. This means, that the static block of that class is executed. If the class has a `public static void initialize()` method, then this is called, too (side note: the `StaticClassLoader` does not check that the `initialize()` method of a class is only called once; it may be called multiple times if for some reason the `StaticClassLoader` is executed more than once. All classes initialized this way should make sure that they can handle this).
+
 ## Miscellaneous
 
 ### Preparation
