@@ -1,3 +1,7 @@
+<!-- WIKIDOC PDFONLY
+<h2>3.2 Build Model Extractors</h2>
+WIKIDOC PDFONLY -->
+
 This kind of extractors is intended to extract information about the conditional compilation of code files.
 
 The extractors are loaded with the mandatory parameter: ```build.extractor.class = <class name>```.

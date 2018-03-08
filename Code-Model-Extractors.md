@@ -1,4 +1,7 @@
-## 3.3 Code Model Extractors
+<!-- WIKIDOC PDFONLY
+<h2>3.3 Code Model Extractors</h2>
+WIKIDOC PDFONLY -->
+
 This kind of extractors is intended to extract information from various code artifacts containing annotated variability. For instance, this may be:
 * Extraction of preprocessor blocks
 * Annotated Abstract Syntax Tree (AST) containing variability information

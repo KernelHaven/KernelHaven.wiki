@@ -1,4 +1,6 @@
-# 3.1 Variability Model Extractors
+<!-- WIKIDOC PDFONLY
+<h2>3.1 Variability Model Extractors</h2>
+WIKIDOC PDFONLY -->
 
 This kind of extractors is intended to extract information from variability models that are relevant for the later analysis. For instance, this may be:
 * Extraction of defined variables (names), optionally with
