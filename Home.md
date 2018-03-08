@@ -32,7 +32,7 @@ WIKIDOC CONFIG -->
 	table td { font-family: Verdana,Geneva,sans-serif; font-size: 8pt; vertical-align: top; padding: 5px; }
 
 	h1 { page-break-before: always; font-size: 26.6px; }
-	h2 { page-break-before: always; margin-top: 3ex; font-size: 20px; }
+	h2 { margin-top: 3ex; font-size: 20px; }
 	h3 { margin-top: 3ex; 13.3px}
 	p {text-align: justify }
    code {
@@ -87,14 +87,14 @@ WIKIDOC COVER -->
             font-size: 26.6px;
             font-family: verdana;
           }
-          div {border-bottom: 1px dashed rgb(200,200,200);}
+          div {border-bottom: 1px dotted rgb(200,200,200);}
           span {float: right;}
           li {list-style: none;}
           ul {
-            font-size: 13px;
+            font-size: 12px;
             font-family: verdana;
           }
-          ul ul {font-size: 85%; }
+          ul ul {font-size: 100%; }
           ul {padding-left: 0em; }
           ul ul {padding-left: 1em;}
           a {text-decoration:none; color: black;}
