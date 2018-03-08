@@ -14,7 +14,7 @@
 --footer-font-name Verdana
 --footer-font-size 10
 --footer-spacing 10
---footer-right "[page] of [frompage]"
+--footer-right "[page] of [topage]"
 --footer-line
 WIKIDOC CONFIG -->
 
