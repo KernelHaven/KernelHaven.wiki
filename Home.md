@@ -5,10 +5,17 @@
 --margin-left 2cm
 --margin-bottom 2cm
 --margin-right 2cm
+--header-font-name Verdana
+--header-font-size 10
+--header-spacing 10
+--header-left University of Hildesheim, SSE
+--header-right KernelHaven Documentation
+--header-line
 --footer-font-name Verdana
---footer-font-size 12
+--footer-font-size 10
 --footer-spacing 10
---footer-right [page]
+--footer-right [page] of [frompage]
+--footer-line
 WIKIDOC CONFIG -->
 
 <!-- WIKIDOC HTMLHEAD
