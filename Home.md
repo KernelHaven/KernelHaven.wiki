@@ -32,7 +32,7 @@ WIKIDOC CONFIG -->
 	table td { font-family: Verdana,Geneva,sans-serif; font-size: 8pt; vertical-align: top; padding: 5px; }
 
 	h1 { page-break-before: always; font-size: 26.6px; }
-	h2 { margin-top: 3ex; font-size: 20px; }
+	h2 { page-break-before: always; margin-top: 3ex; font-size: 20px; }
 	h3 { margin-top: 3ex; 13.3px}
 	p {text-align: justify }
    code {
