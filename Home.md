@@ -45,7 +45,7 @@ WIKIDOC CONFIG -->
     }
 	.breakbefore { page-break-before: always; }
 	.wiki_only { display: none; }
-	pre { 
+    pre { 
            background-color: lightgrey;
            padding: 5px;
            height: auto;
@@ -82,8 +82,12 @@ pre.numberSource a.sourceLine::before
     color: #aaaaaa;
   }
 pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
-div.sourceCode
-  { background-color: lightgrey; }
+div.sourceCode {
+    background-color: lightgrey;
+    padding: 5px;
+    height: auto;
+    width:95%;
+}
 @media screen {
 a.sourceLine::before { text-decoration: underline; }
 }
@@ -97,7 +101,7 @@ code span.cn { color: #000000; } /* Constant */
 code span.co { color: #3f7f5f; font-style: italic; } /* Comment */
 code span.cv { color: #8f5902; font-weight: bold; font-style: italic; } /* CommentVar */
 code span.do { color: #8f5902; font-weight: bold; font-style: italic; } /* Documentation */
-code span.dt { color: #7f0055; font-weight: bold; } /* DataType */
+code span.dt { color: #7f0055; } /* DataType */
 code span.dv { color: #0000cf; } /* DecVal */
 code span.er { color: #a40000; font-weight: bold; } /* Error */
 code span.ex { } /* Extension */
@@ -105,7 +109,7 @@ code span.fl { color: #0000cf; } /* Float */
 code span.fu { color: #000000; } /* Function */
 code span.im { } /* Import */
 code span.in { color: #8f5902; font-weight: bold; font-style: italic; } /* Information */
-code span.kw { color: #7f0055; font-weight: bold; } /* Keyword */
+code span.kw { color: #7f0055; } /* Keyword */
 code span.op { color: #000000; font-weight: bold; } /* Operator */
 code span.ot { color: #000000; } /* Other */
 code span.pp { color: #8f5902; font-style: italic; } /* Preprocessor */
