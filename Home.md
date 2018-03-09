@@ -83,7 +83,7 @@ pre.numberSource a.sourceLine::before
   }
 pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
 div.sourceCode
-  { background-color: #f8f8f8; }
+  { background-color: lightgrey; }
 @media screen {
 a.sourceLine::before { text-decoration: underline; }
 }
