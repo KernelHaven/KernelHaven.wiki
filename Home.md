@@ -118,7 +118,7 @@ code span.ot { color: #000000; } /* Other */
 code span.pp { color: #8f5902; font-style: italic; } /* Preprocessor */
 code span.sc { color: #000000; } /* SpecialChar */
 code span.ss { color: #2a00ff; } /* SpecialString */
-code span.st { color: #2a00ff; } /* String */
+code span.st { color: #2a00ff; white-space: pre; } /* String */
 code span.va { color: #000000; } /* Variable */
 code span.vs { color: #4e9a06; } /* VerbatimString */
 code span.wa { color: #8f5902; font-weight: bold; font-style: italic; } /* Warning */
