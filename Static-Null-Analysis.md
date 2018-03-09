@@ -151,7 +151,7 @@ If in this example the `notNull()` call would be in the `return s` line, then ot
 ## Enabling Static Analysis
 
 To enable the static analysis in an Eclipse project, open `.settings/org.eclipse.jdt.core.prefs` and add the following lines:
-```Properties
+```ini
 org.eclipse.jdt.core.compiler.annotation.inheritNullAnnotations=enabled
 org.eclipse.jdt.core.compiler.annotation.missingNonNullByDefaultAnnotation=ignore
 org.eclipse.jdt.core.compiler.annotation.nonnull=net.ssehub.kernel_haven.util.null_checks.NonNull
