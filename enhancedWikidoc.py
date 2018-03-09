@@ -55,7 +55,7 @@ def parseFile(path, file):
     # Try to convert the source via pandoc to html, otherwise simply
     # open it and treat as pure html
     try:
-        html = subprocess.check_output("pandoc --ascii -r gfm --highlight-style tango" + path + file, shell=True)
+        html = subprocess.check_output("pandoc --ascii -r gfm --highlight-style tango " + path + file, shell=True)
     except subprocess.CalledProcessError:
         print (
         "Could not convert " + file + " with pandoc from github markdown to html, trying to open it as plain html.")
