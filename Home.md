@@ -49,7 +49,7 @@ WIKIDOC CONFIG -->
            background-color: lightgrey;
            padding: 5px;
            height: auto;
-           width:100%;
+           width:95%;
     }
   </STYLE>
 <style type="text/css">
