@@ -35,7 +35,7 @@ The following list describes the usage of the different files and folders:
 -	The ```res/``` folder will contain resource files needed by the extractors. The extractors manage the contents of this themselves; the user does not have to look into this folder.
 An example configuration file (```dead_code.properties```) for executing a dead code analysis on a Linux Kernel could look like this:
 
-```
+```ini
 # Linux Source Tree
 source_tree = /path/to/linux_source
 arch = x86
