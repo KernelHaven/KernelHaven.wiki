@@ -94,10 +94,10 @@ code span.bn { color: #0000cf; } /* BaseN */
 code span.cf { color: #204a87; font-weight: bold; } /* ControlFlow */
 code span.ch { color: #4e9a06; } /* Char */
 code span.cn { color: #000000; } /* Constant */
-code span.co { color: #8f5902; font-style: italic; } /* Comment */
+code span.co { color: #3f7f5f; font-style: italic; } /* Comment */
 code span.cv { color: #8f5902; font-weight: bold; font-style: italic; } /* CommentVar */
 code span.do { color: #8f5902; font-weight: bold; font-style: italic; } /* Documentation */
-code span.dt { color: #7f0055; } /* DataType */
+code span.dt { color: #7f0055; font-weight: bold; } /* DataType */
 code span.dv { color: #0000cf; } /* DecVal */
 code span.er { color: #a40000; font-weight: bold; } /* Error */
 code span.ex { } /* Extension */
@@ -106,8 +106,8 @@ code span.fu { color: #000000; } /* Function */
 code span.im { } /* Import */
 code span.in { color: #8f5902; font-weight: bold; font-style: italic; } /* Information */
 code span.kw { color: #7f0055; font-weight: bold; } /* Keyword */
-code span.op { color: #ce5c00; font-weight: bold; } /* Operator */
-code span.ot { color: #8f5902; } /* Other */
+code span.op { color: #000000; font-weight: bold; } /* Operator */
+code span.ot { color: #000000; } /* Other */
 code span.pp { color: #8f5902; font-style: italic; } /* Preprocessor */
 code span.sc { color: #000000; } /* SpecialChar */
 code span.ss { color: #2a00ff; } /* SpecialString */
