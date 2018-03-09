@@ -28,7 +28,7 @@ An example pipeline for finding configuration mismatches could look like this:
 
 Such an analysis pipeline can be configured in two ways:
 1. The user defines it in the properties file (via a small DSL):
-```Properties
+```Ini
 analysis.class = net.ssehub.kernel_haven.analysis.ConfiguredPipelineAnalysis
 analysis.pipeline = \
     net.ssehub.kernel_haven.config_mismatches.ConfigMismatchDetector( \
