@@ -51,6 +51,9 @@ WIKIDOC CONFIG -->
            height: auto;
            width:95%;
     }
+    body {
+        overflow:hidden;
+    }
   </STYLE>
 <style type="text/css">
 a.sourceLine { display: inline-block; line-height: 1.25; }
