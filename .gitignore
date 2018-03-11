@@ -1,5 +1,6 @@
-# Ignore build artifacts 
+# Ignore build artifacts
 documentation.pdf
+Manual.pdf
 wikidoc.html
 generated-images/
 

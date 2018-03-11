@@ -41,6 +41,10 @@ Prerequisites for Windows: python2, pandoc
                            windows
 ```
 
+pandoc must be at least version 2.0 to support the `gfm` reader. For previous versions, replace
+`-r gfm` with `-r markdown_github` in the pandoc call in `wikidoc.py` and `enhancedWikidoc.py`
+(the `markdown_github` reader is less accurate than the new `gfm` reader).
+
 1. Clone the wiki-repo (https://github.com/KernelHaven/KernelHaven.wiki.git) locally on your machine.
 
 2.  Open a command line prompt and change the working directory to the root folder of the repository with ```cd```
@@ -53,4 +57,3 @@ Prerequisites for Windows: python2, pandoc
 
 3c. for windows issue the following command:
     ```python wikidoc.py ./wkhtmltox-windows/bin/wkhtmltopdf.exe ./```
-    
