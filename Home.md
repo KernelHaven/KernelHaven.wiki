@@ -34,7 +34,7 @@ WIKIDOC CONFIG -->
 	h1 { page-break-before: always; font-size: 20pt; }
 	h2 { margin-top: 3ex; font-size: 16pt; }
 	h3 { margin-top: 3ex; font-size: 13pt; }
-	p {text-align: justify }
+	/* p { text-align: justify } */
 	code {
 		background-color: lightgrey;
 		font-size: 10pt;
