@@ -1,8 +1,12 @@
+<!-- WIKIDOC PDFONLY
+<h2>###_WIKIDOC_TITLE_###</h2>
+WIKIDOC PDFONLY -->
+
 The following list contains a rough overview of the capabilities of KernelHaven.
 
-## Basics
+### Basics
 
-### Extractors
+#### Extractors
 
 There are 3 models for representing parts of software product lines
 
@@ -12,7 +16,7 @@ There are 3 models for representing parts of software product lines
 
 For each of the three models described above, there is an extraction pipeline. Each of these extractor pipelines consists of a single extractor and a provider. The provider is fixed and serves as an interface to provide the result to the analysis component. The extractor is exchangeable via the user configuration. Its task is to create a model from the given software product line files. E.g., the [`KconfigReaderExtractor`](https://github.com/KernelHaven/KconfigReaderExtractor) can be used as a variability model extractor for the Linux Kernel. It reads the Kconfig files in the Linux source tree, creates a `VariabilityModel` based and passes it to the `VariabilityModelProvider`. The extractors for the Build and Variability Model can create exactly one instance of `BuildModel` or `VariabilityModel` (respectively), while the Code Model extractor can create a list of multiple `SourceFile`s.
 
-### Analysis
+#### Analysis
 
 The analysis component inherits from [`AbstractAnalysis`](https://github.com/KernelHaven/KernelHaven/blob/master/src/net/ssehub/kernel_haven/analysis/AbstractAnalysis.java). It basically consists of a single `run()` method that is called after everything is set up. It has access to the three providers: the analysis can tell the providers to start the extraction (the providers then start the extractors) and query the resulting models (the providers block until the models are available). The analysis can start the extraction of a single model multiple times (not in parallel) and change the configuration between the executions.
 
@@ -58,7 +62,7 @@ protected AnalysisComponent<?> createPipeline() throws SetUpException {
 
 TODO: Document [`SplitComponent`](https://github.com/KernelHaven/KernelHaven/blob/master/src/net/ssehub/kernel_haven/analysis/SplitComponent.java)
 
-### Configuration
+#### Configuration
 
 KernelHaven is configured by a single properties file. This configuration is represented by an instance of [`Configuration`](https://github.com/KernelHaven/KernelHaven/blob/master/src/net/ssehub/kernel_haven/config/Configuration.java). New [`Setting`](https://github.com/KernelHaven/KernelHaven/blob/master/src/net/ssehub/kernel_haven/config/Setting.java)s can be registered to this `Configuration`. When they are registered, the user supplied value is read and checked (a `SetUpException` is thrown if e.g. a mandatory `Setting` is missing). After a `Setting` is registered, its value can be retrieved from the configuration. This is properly typed using generics defined by the `Setting`. Refer to [`DefaultSettings`](https://github.com/KernelHaven/KernelHaven/blob/master/src/net/ssehub/kernel_haven/config/DefaultSettings.java) for example `Setting`s used by the main infrastructure.
 
@@ -66,9 +70,9 @@ Plugins that want to add a new setting usually define a `public static final Set
 
 The [`SettingDocumentationGenerator`](https://github.com/KernelHaven/SettingDocumentationGenerator) uses reflection to collect all `Setting` constants in a given set of plugins. It automatically creates a documentation file based on the information stored in the `Setting` instance. This structure has the benefit, that the documentation for each setting is in the code; there is no need for an external, manually updated resource documenting the available settings. For example, [`config_template.properties`](https://github.com/KernelHaven/KernelHaven/blob/master/config_template.properties) is generated like that.
 
-## Utilities
+### Utilities
 
-### I/O
+#### I/O
 
 KernelHaven has utility classes for reading an writing CSV files. The plugin [IOUtils](https://github.com/KernelHaven/IOUtils) adds support for Excel workbooks. The relevant interfaces are:
 * [`ITableReader`](https://github.com/KernelHaven/KernelHaven/blob/master/src/net/ssehub/kernel_haven/util/io/ITableReader.java) for reading (implemented by [`CsvReader`](https://github.com/KernelHaven/KernelHaven/blob/master/src/net/ssehub/kernel_haven/util/io/csv/CsvReader.java)).
@@ -80,7 +84,7 @@ CSV and Excel files can be read and written without the need to differentiate be
 * `TableCollectionReaderFactory` can open a single Excel workbook or CSV file. It should only be used for reading, because a single CSV file can not be extended by more tables.
 * `TableCollectionWriterFactory` creates a new Excel workbook, or a CSV file collection with a common base name (`CsvFileCollection`). This should be used if multiple tables are written. The tables will appear as sheets in the Excel workbook, or as a collection of CSV files with a common base name.
 
-### Boolean Formulas
+#### Boolean Formulas
 
 Sub-classes of [`Formula`](https://github.com/KernelHaven/KernelHaven/blob/master/src/net/ssehub/kernel_haven/util/logic/Formula.java) can be used to create Boolean formulas. There are
 * Conjunction
@@ -98,7 +102,7 @@ The [CnfUtils plugin](https://github.com/KernelHaven/CnfUtils) contains more uti
 
 The [`IFormulaToCnfConverter`](https://github.com/KernelHaven/CnfUtils/blob/master/src/net/ssehub/kernel_haven/cnf/IFormulaToCnfConverter.java) of CnfUtils can be used to convert a Boolean formula to CNF (see also [`FormulaToCnfConverterFactory`](https://github.com/KernelHaven/CnfUtils/blob/master/src/net/ssehub/kernel_haven/cnf/FormulaToCnfConverterFactory.java); the [`SatSolver`](https://github.com/KernelHaven/CnfUtils/blob/master/src/net/ssehub/kernel_haven/cnf/SatSolver.java) can be used to solve the CNF.
 
-### Plugin Initialization
+#### Plugin Initialization
 
 Some plugins may want to initialize themselves, for example to register handlers for certain file types. KernelHaven has a mechanism to implement this: plugins can specify `loadClasses.txt` files. These files have to be accessible to the class loader (just place them together with the class files in the jar). After all plugins are loaded, the infrastructure uses the [`StaticClassLoader`](https://github.com/KernelHaven/KernelHaven/blob/master/src/net/ssehub/kernel_haven/util/StaticClassLoader.java) to search for these files and load all classes specified in them.
 
@@ -113,9 +117,9 @@ some.other.package.Class2
 
 Each of these classes is loaded via `Class.forName()`. This means, that the static block of that class is executed. If the class has a `public static void initialize()` method, then this is called, too (side note: the `StaticClassLoader` does not check that the `initialize()` method of a class is only called once; it may be called multiple times if for some reason the `StaticClassLoader` is executed more than once. All classes initialized this way should make sure that they can handle this).
 
-## Miscellaneous
+### Miscellaneous
 
-### Preparation
+#### Preparation
 
 Some product lines need a preparation step before an analysis can be executed. For this reason, it is possible to run an (or multiple) instance of [`IPreperation`](https://github.com/KernelHaven/KernelHaven/blob/master/src/net/ssehub/kernel_haven/IPreparation.java) before the analysis starts. The `run()` method of this is called after the extractors have been instantiated, but before the analysis is instantiated.
 
