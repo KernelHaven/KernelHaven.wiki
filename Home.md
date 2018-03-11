@@ -37,7 +37,6 @@ WIKIDOC CONFIG -->
 	p {text-align: justify }
 	code {
 		background-color: lightgrey;
-		font-size: 10pt;
 		font-family: monospace !important;
 		position: relative;
 		display: inline-block;
