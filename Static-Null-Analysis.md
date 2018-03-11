@@ -2,7 +2,7 @@
 <h2>###_WIKIDOC_TITLE_###</h2>
 WIKIDOC PDFONLY -->
 
-## Basics
+### Basics
 
 KernelHaven uses annotations to enable [Eclipse' static null analysis](https://help.eclipse.org/neon/index.jsp?topic=%2Forg.eclipse.jdt.doc.user%2Ftasks%2Ftask-using_null_annotations.htm). This static analysis helps to find the following class of bugs:
 ```Java
@@ -73,7 +73,7 @@ void main() {
 
 The annotations can be added to any type use, e.g. return types, parameter types, attributes, local variables. They are automatically inherited, although it is recommended to repeat them in the overwriting method.
 
-## Arrays
+### Arrays
 
 In arrays, we need to differentiate between the reference to the array, and the stored objects in the array:
 ```Java
@@ -91,7 +91,7 @@ Because of this, the null annotations can be added in two places:
 @NonNull Object @NonNull [] array3 = { new Object(), new Object() }; // array and content are both not null
 ```
 
-## Generics
+### Generics
 
 Consider the following class:
 ```Java
@@ -121,7 +121,7 @@ wallet.set(null); // warning, only @NonNull Strings are allowed
 System.out.println(wallet.get().toString()); // no warning, get() is guaranteed to not return null
 ```
 
-## Corner Cases
+### Corner Cases
 
 The static analysis is not perfect, and sometimes warnings are displayed in places where you are absolutely sure that your code is correct. For instance, used third party libraries do not have these annotations (most importantly, the Java Standard Library does not have them). The following code will produce a warning:
 ```Java
