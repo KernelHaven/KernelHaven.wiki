@@ -33,7 +33,7 @@ WIKIDOC CONFIG -->
 			table { border-collapse: collapse;  margin: 1em auto 1em auto; width: 90%; border: 1px solid #ccc; }
 			tr td:first-child { border-right: 1px solid #ccc; width: 2.5cm !important;  }
 			table tr:first-child { background-color: #ddd; }
-			table td { font-family: Verdana,Geneva,sans-serif; font-size: 8pt; vertical-align: top; padding: 5px; }
+			table td { font-family: Verdana, Geneva, sans-serif; font-size: 8pt; vertical-align: top; padding: 5px; }
 
 			h1 { page-break-before: always; font-size: 20pt; }
 			h2 { margin-top: 3ex; font-size: 16pt; }
