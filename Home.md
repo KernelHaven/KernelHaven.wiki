@@ -43,7 +43,7 @@ WIKIDOC CONFIG -->
 			code {
 				background-color: lightgrey;
 				font-size: 10pt;
-				font-family: monospace !important;
+				font-family: "Courier New", Courier, monospace !important;
 				position: relative;
 				display: inline-block;
 				padding: 1px;
@@ -169,14 +169,14 @@ WIKIDOC COVER -->
 					h1 {
 						text-align: left;
 						font-size: 20pt;
-						font-family: verdana;
+						font-family: Verdana, Geneva, sans-serif;
 					}
 					div {border-bottom: 1px dotted rgb(200,200,200);}
 					span {float: right;}
 					li {list-style: none;}
 					ul {
 						font-size: 12pt;
-						font-family: verdana;
+						font-family: Verdana, Geneva, sans-serif;
 					}
 					ul ul {font-size: 100%; }
 					ul {padding-left: 0em; }
