@@ -152,7 +152,7 @@ The `notNull()` method returns the same value that is passed to it, but with a @
 
 If in this example the `notNull()` call would be in the `return s` line, then other potential null errors would not be caught by the static analysis.
 
-## Enabling Static Analysis
+### Enabling Static Analysis
 
 To enable the static analysis in an Eclipse project, open `.settings/org.eclipse.jdt.core.prefs` and add the following lines:
 ```ini
