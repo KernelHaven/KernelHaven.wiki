@@ -9,7 +9,7 @@
 --header-font-size 8
 --header-spacing 10
 --header-left "University of Hildesheim, SSE"
---header-right "KernelHaven Documentation"
+--header-right "[doctitle]"
 --header-line
 --footer-font-name Verdana
 --footer-font-size 8
