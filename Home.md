@@ -21,7 +21,7 @@ WIKIDOC CONFIG -->
 <!-- WIKIDOC HTMLHEAD
 <html>
  <head>
-  <STYLE type='text/css'>
+  <style type='text/css'>
 	html { font-family: Verdana, Geneva, sans-serif; font-size: 12pt; }
 	.covertitle { padding-top: 40%; text-align: right; font-size: 40px; }
 	.generated { font-size: 12px; }
@@ -34,6 +34,7 @@ WIKIDOC CONFIG -->
 	h1 { page-break-before: always; font-size: 20pt; }
 	h2 { margin-top: 3ex; font-size: 16pt; }
 	h3 { margin-top: 3ex; font-size: 13pt; }
+
 	/* p { text-align: justify } */
 	code {
 		background-color: lightgrey;
@@ -44,85 +45,89 @@ WIKIDOC CONFIG -->
 		padding: 1px;
 		height: auto;
 	}
+
 	.breakbefore { page-break-before: always; }
+
 	.wiki_only { display: none; }
+
 	pre {
 		background-color: lightgrey;
 		padding: 5px;
 		height: auto;
 		width: 95%;
 	}
-	body {
-		overflow:hidden;
+
+	@media print {
+		body {
+			overflow:hidden;
+		}
 	}
-  </STYLE>
-<style type="text/css">
-a.sourceLine { display: inline-block; line-height: 1.25; }
-a.sourceLine { pointer-events: none; color: inherit; text-decoration: inherit; }
-a.sourceLine:empty { height: 1.2em; position: absolute; }
-.sourceCode { overflow: visible; }
-code.sourceCode { white-space: pre; position: relative; }
-div.sourceCode { margin: 1em 0; }
-pre.sourceCode { margin: 0; white-space: pre; }
-@media screen {
-div.sourceCode { overflow: auto; }
-}
-@media print {
-code.sourceCode { white-space: pre-wrap; }
-a.sourceLine { text-indent: -1em; padding-left: 1em; }
-}
-pre.numberSource a.sourceLine
-  { position: relative; }
-pre.numberSource a.sourceLine:empty
-  { position: absolute; }
-pre.numberSource a.sourceLine::before
-  { content: attr(data-line-number);
-    position: absolute; left: -5em; text-align: right; vertical-align: baseline;
-    border: none; pointer-events: all;
-    -webkit-touch-callout: none; -webkit-user-select: none;
-    -khtml-user-select: none; -moz-user-select: none;
-    -ms-user-select: none; user-select: none;
-    padding: 0 4px; width: 4em;
-    color: #aaaaaa;
-  }
-pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
-div.sourceCode {
-    background-color: lightgrey;
-    padding: 5px;
-    height: auto;
-    width:95%;
-}
-@media screen {
-a.sourceLine::before { text-decoration: underline; }
-}
-code span.al { color: #ef2929; } /* Alert */
-code span.an { color: #8f5902; font-weight: bold; font-style: italic; } /* Annotation */
-code span.at { color: #646464; } /* Attribute / Annotation */
-code span.bn { color: #0000cf; } /* BaseN */
-code span.cf { color: #204a87; font-weight: bold; } /* ControlFlow */
-code span.ch { color: #4e9a06; } /* Char */
-code span.cn { color: #000000; } /* Constant */
-code span.co { color: #3f7f5f; font-style: italic; } /* Comment */
-code span.cv { color: #8f5902; font-weight: bold; font-style: italic; } /* CommentVar */
-code span.do { color: #8f5902; font-weight: bold; font-style: italic; } /* Documentation */
-code span.dt { color: #7f0055; } /* DataType */
-code span.dv { color: #0000cf; } /* DecVal */
-code span.er { color: #a40000; font-weight: bold; } /* Error */
-code span.ex { } /* Extension */
-code span.fl { color: #0000cf; } /* Float */
-code span.fu { color: #000000; } /* Function */
-code span.im { } /* Import */
-code span.in { color: #8f5902; font-weight: bold; font-style: italic; } /* Information */
-code span.kw { color: #7f0055; } /* Keyword */
-code span.op { color: #000000; font-weight: bold; } /* Operator */
-code span.ot { color: #000000; } /* Other */
-code span.pp { color: #8f5902; font-style: italic; } /* Preprocessor */
-code span.sc { color: #000000; } /* SpecialChar */
-code span.ss { color: #2a00ff; } /* SpecialString */
-code span.st { color: #2a00ff; white-space: pre; } /* String */
-code span.va { color: #000000; } /* Variable */
-code span.vs { color: #4e9a06; } /* VerbatimString */
-code span.wa { color: #8f5902; font-weight: bold; font-style: italic; } /* Warning */
+
+	a.sourceLine { display: inline-block; line-height: 1.25; }
+	a.sourceLine { pointer-events: none; color: inherit; text-decoration: inherit; }
+	a.sourceLine:empty { height: 1.2em; position: absolute; }
+
+
+	code.sourceCode { white-space: pre; position: relative; }
+	div.sourceCode { margin: 1em 0; }
+	pre.sourceCode { margin: 0; white-space: pre; }
+	@media screen {
+		.sourceCode { overflow: visible; }
+		a.sourceLine::before { text-decoration: underline; }
+	}
+	@media print {
+		code.sourceCode { white-space: pre-wrap; }
+		a.sourceLine { text-indent: -1em; padding-left: 1em; }
+	}
+	pre.numberSource a.sourceLine
+	{ position: relative; }
+	pre.numberSource a.sourceLine:empty
+	{ position: absolute; }
+	pre.numberSource a.sourceLine::before
+	{ content: attr(data-line-number);
+		position: absolute; left: -5em; text-align: right; vertical-align: baseline;
+		border: none; pointer-events: all;
+		-webkit-touch-callout: none; -webkit-user-select: none;
+		-khtml-user-select: none; -moz-user-select: none;
+		-ms-user-select: none; user-select: none;
+		padding: 0 4px; width: 4em;
+		color: #aaaaaa;
+	}
+	pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+	div.sourceCode {
+		background-color: lightgrey;
+		padding: 5px;
+		height: auto;
+		width:95%;
+	}
+	code span.al { color: #ef2929; } /* Alert */
+	code span.an { color: #8f5902; font-weight: bold; font-style: italic; } /* Annotation */
+	code span.at { color: #646464; } /* Attribute / Annotation */
+	code span.bn { color: #0000cf; } /* BaseN */
+	code span.cf { color: #204a87; font-weight: bold; } /* ControlFlow */
+	code span.ch { color: #4e9a06; } /* Char */
+	code span.cn { color: #000000; } /* Constant */
+	code span.co { color: #3f7f5f; font-style: italic; } /* Comment */
+	code span.cv { color: #8f5902; font-weight: bold; font-style: italic; } /* CommentVar */
+	code span.do { color: #8f5902; font-weight: bold; font-style: italic; } /* Documentation */
+	code span.dt { color: #7f0055; } /* DataType */
+	code span.dv { color: #0000cf; } /* DecVal */
+	code span.er { color: #a40000; font-weight: bold; } /* Error */
+	code span.ex { } /* Extension */
+	code span.fl { color: #0000cf; } /* Float */
+	code span.fu { color: #000000; } /* Function */
+	code span.im { } /* Import */
+	code span.in { color: #8f5902; font-weight: bold; font-style: italic; } /* Information */
+	code span.kw { color: #7f0055; } /* Keyword */
+	code span.op { color: #000000; font-weight: bold; } /* Operator */
+	code span.ot { color: #000000; } /* Other */
+	code span.pp { color: #8f5902; font-style: italic; } /* Preprocessor */
+	code span.sc { color: #000000; } /* SpecialChar */
+	code span.ss { color: #2a00ff; } /* SpecialString */
+	code span.st { color: #2a00ff; white-space: pre; } /* String */
+	code span.va { color: #000000; } /* Variable */
+	code span.vs { color: #4e9a06; } /* VerbatimString */
+	code span.wa { color: #8f5902; font-weight: bold; font-style: italic; } /* Warning */
   </style>
  </head>
  <body>
