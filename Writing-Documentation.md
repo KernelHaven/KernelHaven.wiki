@@ -50,11 +50,8 @@ pandoc must be at least version 2.0 to support the `gfm` reader. For previous ve
 2.  Open a command line prompt and change the working directory to the root folder of the repository with ```cd```
 
 3.
-	a. for Linux issue the following command:
-		```python wikidoc.py ./wkhtmltox-linux/bin/wkhtmltopdf ./```
+	a. for Linux issue the following command: `python wikidoc.py ./wkhtmltox-linux/bin/wkhtmltopdf ./`
 
-	b. for macOs issue the following command:
-		```python wikidoc.py ./wkhtmltox-macos/bin/wkhtmltopdf ./```
+	b. for macOs issue the following command: `python wikidoc.py ./wkhtmltox-macos/bin/wkhtmltopdf ./`
 
-	c. for windows issue the following command:
-		```python wikidoc.py ./wkhtmltox-windows/bin/wkhtmltopdf.exe ./```
+	c. for windows issue the following command: `python wikidoc.py ./wkhtmltox-windows/bin/wkhtmltopdf.exe ./`
