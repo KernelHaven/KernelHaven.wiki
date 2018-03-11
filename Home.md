@@ -156,14 +156,14 @@ WIKIDOC COVER -->
         <style>
           h1 {
             text-align: left;
-            font-size: 26.6px;
+            font-size: 20pt;
             font-family: verdana;
           }
           div {border-bottom: 1px dotted rgb(200,200,200);}
           span {float: right;}
           li {list-style: none;}
           ul {
-            font-size: 12px;
+            font-size: 12pt;
             font-family: verdana;
           }
           ul ul {font-size: 100%; }
