@@ -6,13 +6,13 @@
 --margin-bottom 2cm
 --margin-right 2cm
 --header-font-name Verdana
---header-font-size 10
+--header-font-size 8
 --header-spacing 10
 --header-left "University of Hildesheim, SSE"
 --header-right "KernelHaven Documentation"
 --header-line
 --footer-font-name Verdana
---footer-font-size 10
+--footer-font-size 8
 --footer-spacing 10
 --footer-right "[page] of [topage]"
 --footer-line
@@ -22,7 +22,7 @@ WIKIDOC CONFIG -->
 <html>
  <head>
   <STYLE type='text/css'>
-	html { font-family: Verdana, Geneva, sans-serif; font-size: 16px; }
+	html { font-family: Verdana, Geneva, sans-serif; font-size: 14pt; }
 	.covertitle { padding-top: 40%; text-align: right; font-size: 40px; }
 	.generated { font-size: 12px; }
 
@@ -31,9 +31,9 @@ WIKIDOC CONFIG -->
 	table tr:first-child { background-color: #ddd; }
 	table td { font-family: Verdana,Geneva,sans-serif; font-size: 8pt; vertical-align: top; padding: 5px; }
 
-	h1 { page-break-before: always; font-size: 27px; }
-	h2 { margin-top: 3ex; font-size: 21px; }
-	h3 { margin-top: 3ex; font-size: 17px}
+	h1 { page-break-before: always; font-size: 24pt; }
+	h2 { margin-top: 3ex; font-size: 20pt; }
+	h3 { margin-top: 3ex; font-size: 14pt; }
 	p {text-align: justify }
    code {
            background-color: lightgrey;
@@ -94,7 +94,7 @@ div.sourceCode {
 @media screen {
 a.sourceLine::before { text-decoration: underline; }
 }
-code {font-size: 12px; }
+code {font-size: 12pt; }
 code span.al { color: #ef2929; } /* Alert */
 code span.an { color: #8f5902; font-weight: bold; font-style: italic; } /* Annotation */
 code span.at { color: #646464; } /* Attribute / Annotation */
