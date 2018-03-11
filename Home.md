@@ -70,23 +70,23 @@ WIKIDOC CONFIG -->
 				font-weight: bold;
 			}
 
-			html { font-family: liberationSans, sans-serif; font-size: 14pt; }
+			html { font-family: liberationSans, sans-serif; font-size: 16pt; }
 			.covertitle { padding-top: 40%; text-align: right; font-size: 40px; }
-			.generated { font-size: 12px; }
+			.generated { font-size: 14px; }
 
 			table { border-collapse: collapse;  margin: 1em auto 1em auto; width: 90%; border: 1px solid #ccc; }
 			tr td:first-child { border-right: 1px solid #ccc; width: 2.5cm !important;  }
 			table tr:first-child { background-color: #ddd; }
-			table td { font-family: liberationSans, sans-serif; font-size: 10pt; vertical-align: top; padding: 5px; }
+			table td { font-family: liberationSans, sans-serif; font-size: 12pt; vertical-align: top; padding: 5px; }
 
-			h1 { page-break-before: always; font-size: 24pt; }
-			h2 { margin-top: 3ex; font-size: 20pt; }
-			h3 { margin-top: 3ex; font-size: 16pt; }
+			h1 { page-break-before: always; font-size: 26pt; }
+			h2 { margin-top: 3ex; font-size: 22pt; }
+			h3 { margin-top: 3ex; font-size: 18pt; }
 
 			/* p { text-align: justify } */
 			code {
 				background-color: lightgrey;
-				font-size: 12pt;
+				font-size: 13pt;
 				font-family: liberationMono, monospace !important;
 				position: relative;
 				display: inline-block;
@@ -191,7 +191,7 @@ WIKIDOC HTMLFOOT -->
 <!-- WIKIDOC COVER
 		<div class='covertitle'>
 			<b>KernelHaven</b> Documentation<br />
-			<span class='generated'>generated from github wiki: ###_WIKIDOC_GENDATE_###</span>
+			<span class='generated'>Generated from GitHub Wiki: ###_WIKIDOC_GENDATE_###</span>
 		</div>
 WIKIDOC COVER -->
 
