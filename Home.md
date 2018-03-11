@@ -36,21 +36,21 @@ WIKIDOC CONFIG -->
 	h3 { margin-top: 3ex; font-size: 13pt; }
 	p {text-align: justify }
 	code {
-			background-color: lightgrey;
-			font-family: monospace !important;
-			font-size: 10pt;
-			position: relative;
-			display: inline-block;
-			padding: 1px;
-			height: auto;
+		background-color: lightgrey;
+		font-size: 10pt;
+		font-family: monospace !important;
+		position: relative;
+		display: inline-block;
+		padding: 1px;
+		height: auto;
 	}
 	.breakbefore { page-break-before: always; }
 	.wiki_only { display: none; }
 	pre {
-			background-color: lightgrey;
-			padding: 5px;
-			height: auto;
-			width:95%;
+		background-color: lightgrey;
+		padding: 5px;
+		height: auto;
+		width: 95%;
 	}
 	body {
 		overflow:hidden;
