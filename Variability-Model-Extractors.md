@@ -26,7 +26,7 @@ Requires the following configuration in the KernelHaven properties:
 * None as it is provided by the infrastructure
 
 ## 3.1.2 KconfigReaderExtractor
-A variability model extractor for **Kconfig**-based product lines based on the KconfigReader tool. This extractor is provided by the [KconfigReaderExtractor](http://jenkins.sse.uni-hildesheim.de/job/KernelHaven_KconfigReaderExtractor/lastSuccessfulBuild/artifact/build/jar/KconfigReaderExtractor_withsource.jar) extension.
+A variability model extractor for **Kconfig**-based product lines based on the KconfigReader tool. This extractor is provided by the [KconfigReaderExtractor](https://jenkins.sse.uni-hildesheim.de/job/KernelHaven_KconfigReaderExtractor/lastSuccessfulBuild/artifact/build/jar/KconfigReaderExtractor_withsource.jar) extension.
 
 **Capabilities**
 
@@ -41,7 +41,7 @@ Requires the following configuration in the KernelHaven properties:
 **Dependencies**
 - Only runs on a Linux operating system.
 - Requires a C compiler and ```make``` to be installed. On Ubuntu, just install the ```build-essential``` package via: ```sudo apt install build-essential```
-- [KconfigReaderExtractor](http://jenkins.sse.uni-hildesheim.de/job/KernelHaven_KconfigReaderExtractor/lastSuccessfulBuild/artifact/build/jar/KconfigReaderExtractor_withsource.jar) installed in plug-ins folder
+- [KconfigReaderExtractor](https://jenkins.sse.uni-hildesheim.de/job/KernelHaven_KconfigReaderExtractor/lastSuccessfulBuild/artifact/build/jar/KconfigReaderExtractor_withsource.jar) installed in plug-ins folder
 
 **Configuration**
 

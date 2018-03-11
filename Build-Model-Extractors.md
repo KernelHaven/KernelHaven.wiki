@@ -17,7 +17,7 @@ Requires the following configuration in the KernelHaven properties:
 ```build.extractor.class = net.ssehub.kernel_haven.build_model.EmptyBuildModelExtractor```
 
 ### 3.2.2 KbuildMinerExtractor
-A build model extractor for Kbuild-based product lines based on the KbuildMiner tool. This extractor is provided by the [KbuildMinerExtractor](http://jenkins.sse.uni-hildesheim.de/job/KernelHaven_KbuildMinerExtractor/lastSuccessfulBuild/artifact/build/jar/KbuildminerExtractor_withsource.jar) extension.
+A build model extractor for Kbuild-based product lines based on the KbuildMiner tool. This extractor is provided by the [KbuildMinerExtractor](https://jenkins.sse.uni-hildesheim.de/job/KernelHaven_KbuildMinerExtractor/lastSuccessfulBuild/artifact/build/jar/KbuildminerExtractor_withsource.jar) extension.
 
 **Capabilities**
 This extractor finds conditional compilation settings in the Kbuild files (```Kbuild*```, ```Makefile*```) of the Linux Kernel.
@@ -28,7 +28,7 @@ Requires the following configuration in the KernelHaven properties:
 ```build.extractor.class = net.ssehub.kernel_haven.kbuildminer.KbuildMinerExtractor```
 
 **Dependencies**
-* [KbuildMinerExtractor](http://jenkins.sse.uni-hildesheim.de/job/KernelHaven_KbuildMinerExtractor/lastSuccessfulBuild/artifact/build/jar/KbuildminerExtractor_withsource.jar) installed in plug-ins folder
+* [KbuildMinerExtractor](https://jenkins.sse.uni-hildesheim.de/job/KernelHaven_KbuildMinerExtractor/lastSuccessfulBuild/artifact/build/jar/KbuildminerExtractor_withsource.jar) installed in plug-ins folder
 
 **Configuration**
 

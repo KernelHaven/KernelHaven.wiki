@@ -59,7 +59,7 @@ Set ```code.extractor.class``` to ```net.ssehub.kernel_haven.typechef.TypechefEx
 TODO
 
 ### 3.3.4 srcMLExtractor
-A code model extractor for C code based on the [srcML](http://www.srcml.org/).
+A code model extractor for C code based on the [srcML](https://www.srcml.org/).
 
 **Capabilities**
 
@@ -73,4 +73,4 @@ Requires the following configuration in the KernelHaven properties:
 
 **Dependencies**
 * Runs on Windows 64 Bit, Linux 64 Bit, and MacOS El Capitan or later
-* [srcMLExtractor](http://jenkins.sse.uni-hildesheim.de/job/KernelHaven_SrcMlExtractor/lastSuccessfulBuild/artifact/build/jar/SrcMLExtractor_withsource.jar) installed in plug-ins folder
+* [srcMLExtractor](https://jenkins.sse.uni-hildesheim.de/job/KernelHaven_SrcMlExtractor/lastSuccessfulBuild/artifact/build/jar/SrcMLExtractor_withsource.jar) installed in plug-ins folder
