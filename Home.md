@@ -5,13 +5,13 @@
 --margin-left 2cm
 --margin-bottom 2cm
 --margin-right 2cm
---header-font-name Verdana
+--header-font-name LiberationSans
 --header-font-size 8
 --header-spacing 10
 --header-left "University of Hildesheim, SSE"
 --header-right "[doctitle]"
 --header-line
---footer-font-name Verdana
+--footer-font-name LiberationSans
 --footer-font-size 8
 --footer-spacing 10
 --footer-right "[page] of [topage]"
@@ -191,7 +191,7 @@ WIKIDOC HTMLFOOT -->
 <!-- WIKIDOC COVER
 		<div class='covertitle'>
 			<b>KernelHaven</b> Documentation<br />
-			<span class='generated'>Generated from GitHub Wiki: ###_WIKIDOC_GENDATE_###</span>
+			<span class='generated'>Generated from GitHub Wiki on ###_WIKIDOC_GENDATE_###</span>
 		</div>
 WIKIDOC COVER -->
 
@@ -213,14 +213,14 @@ WIKIDOC COVER -->
 					h1 {
 						text-align: left;
 						font-size: 20pt;
-						font-family: liberationSans, sans-serif;
+						font-family: LiberationSans, sans-serif;
 					}
 					div {border-bottom: 1px dotted rgb(200,200,200);}
 					span {float: right;}
 					li {list-style: none;}
 					ul {
 						font-size: 12pt;
-						font-family: liberationSans, sans-serif;
+						font-family: LiberationSans, sans-serif;
 					}
 					ul ul {font-size: 100%; }
 					ul {padding-left: 0em; }
