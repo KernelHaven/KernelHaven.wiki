@@ -26,24 +26,68 @@ WIKIDOC CONFIG -->
 		<meta charset="UTF-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1.0">
 		<style type='text/css'>
-			html { font-family: Verdana, Geneva, sans-serif; font-size: 12pt; }
+			/* Liberation Sans */
+			@font-face {
+				font-family: liberationSans;
+				src: url(fonts/LiberationSans-Regular.ttf);
+			}
+			@font-face {
+				font-family: liberationSans;
+				src: url(fonts/LiberationSans-Italic.ttf);
+				font-style: italic;
+			}
+			@font-face {
+				font-family: liberationSans;
+				src: url(fonts/LiberationSans-Bold.ttf);
+				font-weight: bold;
+			}
+			@font-face {
+				font-family: liberationSans;
+				src: url(fonts/LiberationSans-BoldItalic.ttf);
+				font-style: italic;
+				font-weight: bold;
+			}
+
+			/* Liberation Mono */
+			@font-face {
+				font-family: liberationMono;
+				src: url(fonts/LiberationMono-Regular.ttf);
+			}
+			@font-face {
+				font-family: liberationMono;
+				src: url(fonts/LiberationMono-Italic.ttf);
+				font-style: italic;
+			}
+			@font-face {
+				font-family: liberationMono;
+				src: url(fonts/LiberationMono-Bold.ttf);
+				font-weight: bold;
+			}
+			@font-face {
+				font-family: liberationMono;
+				src: url(fonts/LiberationMono-BoldItalic.ttf);
+				font-style: italic;
+				font-weight: bold;
+			}
+
+			html { font-family: liberationSans, sans-serif; font-size: 14pt; }
 			.covertitle { padding-top: 40%; text-align: right; font-size: 40px; }
 			.generated { font-size: 12px; }
 
 			table { border-collapse: collapse;  margin: 1em auto 1em auto; width: 90%; border: 1px solid #ccc; }
 			tr td:first-child { border-right: 1px solid #ccc; width: 2.5cm !important;  }
 			table tr:first-child { background-color: #ddd; }
-			table td { font-family: Verdana, Geneva, sans-serif; font-size: 8pt; vertical-align: top; padding: 5px; }
+			table td { font-family: liberationSans, sans-serif; font-size: 10pt; vertical-align: top; padding: 5px; }
 
-			h1 { page-break-before: always; font-size: 20pt; }
-			h2 { margin-top: 3ex; font-size: 16pt; }
-			h3 { margin-top: 3ex; font-size: 13pt; }
+			h1 { page-break-before: always; font-size: 24pt; }
+			h2 { margin-top: 3ex; font-size: 20pt; }
+			h3 { margin-top: 3ex; font-size: 16pt; }
 
 			/* p { text-align: justify } */
 			code {
 				background-color: lightgrey;
-				font-size: 10pt;
-				font-family: "Courier New", Courier, monospace !important;
+				font-size: 12pt;
+				font-family: liberationMono, monospace !important;
 				position: relative;
 				display: inline-block;
 				padding: 1px;
@@ -169,14 +213,14 @@ WIKIDOC COVER -->
 					h1 {
 						text-align: left;
 						font-size: 20pt;
-						font-family: Verdana, Geneva, sans-serif;
+						font-family: liberationSans, sans-serif;
 					}
 					div {border-bottom: 1px dotted rgb(200,200,200);}
 					span {float: right;}
 					li {list-style: none;}
 					ul {
 						font-size: 12pt;
-						font-family: Verdana, Geneva, sans-serif;
+						font-family: liberationSans, sans-serif;
 					}
 					ul ul {font-size: 100%; }
 					ul {padding-left: 0em; }
