@@ -2,7 +2,7 @@
 <h2>###_WIKIDOC_TITLE_###</h2>
 WIKIDOC PDFONLY -->
 
-KernelHaven is written in Java, and thus does not depend on any specific operating system. The only requirement for executing KernelHaven is an installed Java VM (version 8, version 9 is unsupported at the moment). However, some extractors are not platform independent; they usually only run on Linux. Refer to the different plug-in descriptions for additional limitations and dependencies. KernelHaven and all extractors developed by us are tested to run at least on Ubuntu 16.04.
+KernelHaven is written in Java, and thus does not depend on any specific operating system. The only requirement for executing KernelHaven is an installed Java VM (version 8 or later). However, some extractors are not platform independent; they usually only run on Linux. Refer to the different plug-in descriptions for additional limitations and dependencies. KernelHaven and all extractors developed by us are tested to run at least on Ubuntu 16.04.
 KernelHaven does not require any specific directory structure. All paths that are relevant for an execution can be configured. However, an installation of KernelHaven typically looks like this:
 
 ```
@@ -79,6 +79,14 @@ To execute the infrastructure with the given configuration, start kernel_haven.j
 ```
 java –jar kernel_haven.jar dead_code.properties
 ```
+
+For Java 9 and later, an additional parameter is required for the Java virtual machine:
+
+```
+java -Djava.system.class.loader=net.ssehub.kernel_haven.util.KernelHavenClassLoader kernel_haven.jar dead_code.properties
+```
+
+This is required so that the plugin system of KernelHaven continues to work with the new module system of Java 9.
 
 KernelHaven also supports archiving of an execution. If it is enabled, all relevant files are combined into a Zip archive after the execution finished. To enable archiving, either set the configuration option archive to true in the properties file, or start KernelHaven with the –-archive parameter:
 
