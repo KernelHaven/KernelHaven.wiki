@@ -1,5 +1,5 @@
 <!-- WIKIDOC PDFONLY
-<h2>3.3 Code Model Extractors</h2>
+<h2 style="page-break-before: always;">3.3 Code Model Extractors</h2>
 WIKIDOC PDFONLY -->
 
 This kind of extractors is intended to extract information from various code artifacts containing annotated variability. For instance, this may be:
@@ -74,3 +74,22 @@ Requires the following configuration in the KernelHaven properties:
 **Dependencies**
 * Runs on Windows 64 Bit, Linux 64 Bit, and MacOS El Capitan or later
 * [srcMLExtractor](https://jenkins.sse.uni-hildesheim.de/job/KernelHaven_SrcMlExtractor/lastSuccessfulBuild/artifact/build/jar/SrcMLExtractor_withsource.jar) installed in plug-ins folder
+
+### 3.3.5 CodeBlockExtractor
+A code model extractor for #ifdefs , which works similar as the UndertakerExtractor.
+
+**Capabilities**
+
+This extractor finds ```#ifdef``` (and similar) blocks in source files (*.c, *.h, *.S) and extracts the hierarchical condition structure.
+
+
+**Usage**
+
+Requires the following configuration in the KernelHaven properties:
+
+```code.extractor.class = net.ssehub.kernel_haven.block_extractor.CodeBlockExtractor```
+
+**Dependencies**
+
+* Platform independent: Runs on all OS
+* [CodeBlockExtractor](https://jenkins.sse.uni-hildesheim.de/view/KernelHaven/job/KernelHaven_CodeBlockExtractor/lastSuccessfulBuild/artifact/build/jar/CodeBlockExtractor_withsource.jar) installed in plug-ins folder
