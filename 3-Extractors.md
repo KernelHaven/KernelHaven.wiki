@@ -6,3 +6,75 @@ The following sections introduce some commonly used extractor plug-ins for Kerne
 * [Variability Model Extractors](Variability-Model-Extractors)
 * [Build Model Extractors](Build-Model-Extractors)
 * [Code Extractors](Code-Model-Extractors)
+
+The following table gives an brief overview of the provides extractors.
+<table>
+<tbody>
+<tr>
+<th>Extractor</th>
+<th>Artifacts</th>
+<th>Description</th>
+<th>OS</th>
+<th>License</th>
+</tr>
+<tr>
+<th colspan="5">Variability Model Extractors</th>
+</tr>
+<tr>
+<th>DIMACSVariabilityModelExtractor</th>
+<td>Single DIMACS file</td>
+<td>Converts a single DIMACS file.</td>
+<td>Any OS</td>
+<td><a href="https://www.apache.org/licenses/LICENSE-2.0.html">Apache License 2.0</a></td>
+</tr>
+<tr>
+<th><a href="https://github.com/KernelHaven/KconfigReaderExtractor">KconfigReaderExtractor</a></th>
+<td>Kconfig files</td>
+<td>Converts Kconfig models, requires the base folder.</td>
+<td>Linux</td>
+<td><a href="https://www.gnu.org/licenses/gpl-3.0.html">GPLv3</a></td>
+</tr>
+  <tr>
+<th colspan="5">Build Model Extractors</th>
+</tr>
+<tr>
+<th><a href="https://github.com/KernelHaven/KbuildMinerExtractor">KbuildMinerExtractor</a></th>
+<td>KBuild / Makefile</td>
+<td>Parses heuristically KBuild files.</td>
+<td>Any</td>
+<td><a href="https://www.gnu.org/licenses/gpl-3.0.html">GPLv3</a></td>
+</tr>
+  <tr>
+<th colspan="5">Code Model Extractors</th>
+</tr>
+<tr>
+<th><a href="https://github.com/KernelHaven/UndertakerExtractor">UndertakerExtractor</a></th>
+<td>*.c, *.h, *.s</td>
+<td>Extracts preprocessoer blocks from code files.</td>
+<td>Linux</td>
+<td><a href="https://www.gnu.org/licenses/gpl-3.0.html">GPLv3</a></td>
+</tr>
+<tr>
+<th><a href="https://github.com/KernelHaven/CodeBlockExtractor">CodeBlockExtractor</a></th>
+<td>*.c, *.h, *.s</td>
+<td>Extracts preprocessoer blocks from code files.</td>
+<td>Any OS</td>
+<td><a href="https://www.apache.org/licenses/LICENSE-2.0.html">Apache License 2.0</a></td>
+</tr>
+<tr>
+<th><a href="https://github.com/KernelHaven/srcMLExtractor">srcMLExtractor</a></th>
+<td>*.c, *.h</td>
+<td>Extracts an AST containing variability information.</td>
+<td>Any OS</td>
+<td><a href="https://www.gnu.org/licenses/gpl-3.0.html">GPLv3</a></td>
+</tr>
+</tr>
+<tr>
+<th><a href="https://github.com/KernelHaven/TypeChefExtractor">TypeChefExtractor</a></th>
+<td>*.c</td>
+<td>Extracts an AST containing variability information, macro-aware. 150% AST contaoning all legal combinations. Requires much memory and detailed configuration of headers and is very slow. Probalby the most detailed information.</td>
+<td>Any OS</td>
+<td><a href="https://www.apache.org/licenses/LICENSE-2.0.html">Apache License 2.0</a></td>
+</tr>
+</tbody>
+</table>
