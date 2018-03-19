@@ -77,7 +77,14 @@ WIKIDOC CONFIG -->
 			table { border-collapse: collapse;  margin: 1em auto 1em auto; width: 90%; border: 1px solid #ccc; }
 			tr td:first-child { border-right: 1px solid #ccc; width: 2.5cm !important;  }
 			table tr:first-child { background-color: #ddd; }
-			table td { font-family: liberationSans, sans-serif; font-size: 12pt; vertical-align: top; padding: 5px; }
+			table td { font-family: liberationSans, sans-serif; font-size: 12pt; vertical-align: top;
+padding: 5px; }
+th, td  {
+    border: 1px solid black;
+}
+tr:nth-child(even) {
+    background-color: #f6f8fa;
+}
 
 			h1 { page-break-before: always; font-size: 26pt; }
 			h2 { margin-top: 3ex; font-size: 22pt; }
