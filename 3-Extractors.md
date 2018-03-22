@@ -64,7 +64,7 @@ The following table gives an brief overview of the provides extractors.
 <tr>
 <th><a href="https://github.com/KernelHaven/srcMLExtractor">srcMLExtractor</a></th>
 <td>*.c, *.h</td>
-<td>Extracts an AST containing variability information.</td>
+<td>Extracts a coarse-grained AST containing variability information.</td>
 <td>Any OS</td>
 <td><a href="https://www.gnu.org/licenses/gpl-3.0.html">GPLv3</a></td>
 </tr>
