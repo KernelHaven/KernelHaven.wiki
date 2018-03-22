@@ -70,7 +70,11 @@ WIKIDOC CONFIG -->
 				font-weight: bold;
 			}
 
-			html { font-family: liberationSans, sans-serif; font-size: 16pt; }
+html {
+    font-family: liberationSans, sans-serif;
+    font-size: 16pt;
+    text-align: justify;
+}
 			.covertitle { padding-top: 40%; text-align: right; font-size: 40px; }
 			.generated { font-size: 14px; }
 
