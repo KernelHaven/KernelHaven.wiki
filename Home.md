@@ -103,6 +103,7 @@ tr:nth-child(even) {
 				display: inline-block;
 				padding: 1px;
 				height: auto;
+                                text-align: left;
 			}
 
 			.breakbefore { page-break-before: always; }
