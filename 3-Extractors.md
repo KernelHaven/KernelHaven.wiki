@@ -72,7 +72,7 @@ The following table gives an brief overview of the provides extractors.
 <tr>
 <th><a href="https://github.com/KernelHaven/TypeChefExtractor">TypeChefExtractor</a></th>
 <td>*.c</td>
-<td>Extracts an AST containing variability information, macro-aware. 150% AST contaoning all legal combinations. Requires much memory and detailed configuration of headers and is very slow. Probalby the most detailed information.</td>
+<td>Extracts a 150% variability-aware and macro-aware AST containing all legal code combinations. Requires much memory and is very slow (compared with the other extractors). Further, it requires a detailed configuration of headers and non-Boolean Features. Provides the most detailed information.</td>
 <td>Any OS</td>
 <td><a href="https://www.apache.org/licenses/LICENSE-2.0.html">Apache License 2.0</a></td>
 </tr>
