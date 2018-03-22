@@ -8,7 +8,7 @@ The following sections introduce some commonly used extractor plug-ins for Kerne
 * [Code Extractors](Code-Model-Extractors)
 
 The following table gives an brief overview of the provides extractors.
-<table>
+<table width="100%">
 <tbody>
 <tr>
 <th>Extractor</th>
