@@ -21,7 +21,7 @@ The following table gives an brief overview of the provides extractors.
 <th colspan="5">Variability Model Extractors</th>
 </tr>
 <tr>
-<th>DIMACSVariabilityModelExtractor</th>
+<th>DIMACS&shy;Variability&shy;Model&shy;Extractor</th>
 <td>Single DIMACS file</td>
 <td>Converts a single DIMACS file.</td>
 <td>Any OS</td>
