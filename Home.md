@@ -103,7 +103,6 @@ tr:nth-child(even) {
 				display: inline-block;
 				padding: 1px;
 				height: auto;
-                                text-align: left;
 			}
 
 			.breakbefore { page-break-before: always; }
@@ -123,7 +122,7 @@ tr:nth-child(even) {
 				}
 			}
 
-			a.sourceLine { display: inline-block; line-height: 1.25; }
+			a.sourceLine { display: inline-block; line-height: 1.25; text-align: left;}
 			a.sourceLine { pointer-events: none; color: inherit; text-decoration: inherit; }
 			a.sourceLine:empty { height: 1.2em; position: absolute; }
 
