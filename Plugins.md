@@ -1,3 +1,7 @@
+<!-- WIKIDOC PDFONLY
+<h2 style="page-break-before: always;">###_WIKIDOC_TITLE_###</h2>
+WIKIDOC PDFONLY -->
+
 The following list provides an overview about required and optional plug-in combinations (plug-in in row uses plug-in in column). For instance, FeatureEffectAnalysis requires CnfUtils. Note: The ConfigurationMismatchAnalysis may operate on already extracted data. In this case only the CnfUtils are required. Otherwise the FeatureEffectAnalysis and all its required plug-ins are required:
 
 <table width="100%">
@@ -7,19 +11,19 @@ The following list provides an overview about required and optional plug-in comb
     <th><a href="https://github.com/KernelHaven/CnfUtils">CnfUtils</a></th>
     <th><a href="https://github.com/KernelHaven/IOUtils">IOUtils</a></th>
     <th><a href="https://github.com/KernelHaven/NonBooleanUtils">NonBooleanUtils</a></th>
-    <th><a href="https://github.com/KernelHaven/KconfigReaderExtractor">KconfigReaderExtractor</a></th>
-    <th><a href="https://github.com/KernelHaven/UndertakerExtractor">UndertakerExtractor</a></th>
-    <th><a href="https://github.com/KernelHaven/CodeBlockExtractor">CodeBlockExtractor</a></th>
-    <th><a href="https://github.com/KernelHaven/TypeChefExtractor">TypeChefExtractor</a></th>
-    <th><a href="https://github.com/KernelHaven/srcMLExtractor">srcMLExtractor</a></th>
-    <th><a href="https://github.com/KernelHaven/KbuildMinerExtractor">KbuildMinerExtractor</a></th>
-    <th><a href="https://github.com/KernelHaven/UnDeadAnalyzer">UnDeadAnalyzer</a></th>
-    <th><a href="https://github.com/KernelHaven/FeatureEffectAnalysis">FeatureEffectAnalyzer</a></th>
+    <th><a href="https://github.com/KernelHaven/KconfigReaderExtractor">KconfigReader</a></th>
+    <th><a href="https://github.com/KernelHaven/UndertakerExtractor">Undertaker</a></th>
+    <th><a href="https://github.com/KernelHaven/CodeBlockExtractor">CodeBlock</a></th>
+    <th><a href="https://github.com/KernelHaven/TypeChefExtractor">TypeChef</a></th>
+    <th><a href="https://github.com/KernelHaven/srcMLExtractor">srcML</a></th>
+    <th><a href="https://github.com/KernelHaven/KbuildMinerExtractor">KbuildMiner</a></th>
+    <th><a href="https://github.com/KernelHaven/UnDeadAnalyzer">UnDead</a></th>
+    <th><a href="https://github.com/KernelHaven/FeatureEffectAnalysis">FeatureEffect</a></th>
     <th><a href="https://github.com/KernelHaven/MetricHaven">MetricHaven</a></th>
     <th><a href="https://github.com/KernelHaven/ConfigurationMismatchAnalysis">Configuration Mismatches</a></th>
   </tr>
   <tr>
-    <th colspan="14">Utilities</th>
+    <th align="center" colspan="14">Utilities</th>
   </tr>
   <tr>
     <!-- CnfUtils -->
@@ -77,7 +81,7 @@ The following list provides an overview about required and optional plug-in comb
   </tr>
   <tr>
     <!-- KconfigReaderExtractor -->
-    <th><a href="https://github.com/KernelHaven/KconfigReaderExtractor">KconfigReaderExtractor</a></th>
+    <th><a href="https://github.com/KernelHaven/KconfigReader">KconfigReaderExtractor</a></th>
     <td align="center"></td>
     <td align="center"></td>
     <td align="center"></td>
@@ -94,7 +98,7 @@ The following list provides an overview about required and optional plug-in comb
   </tr>
   <tr>
     <!-- UndertakerExtractor -->
-    <th><a href="https://github.com/KernelHaven/UndertakerExtractor">UndertakerExtractor</a></th>
+    <th><a href="https://github.com/KernelHaven/Undertaker">UndertakerExtractor</a></th>
     <td align="center"></td>
     <td align="center"></td>
     <td align="center"></td>
@@ -111,7 +115,7 @@ The following list provides an overview about required and optional plug-in comb
   </tr>
   <tr>
     <!-- CodeBlockExtractor -->
-    <th><a href="https://github.com/KernelHaven/CodeBlockExtractor">CodeBlockExtractor</a></th>
+    <th><a href="https://github.com/KernelHaven/CodeBlock">CodeBlockExtractor</a></th>
     <td align="center"></td>
     <td align="center"></td>
     <td align="center"></td>
@@ -128,7 +132,7 @@ The following list provides an overview about required and optional plug-in comb
   </tr>
   <tr>
     <!-- TypeChefExtractor -->
-    <th><a href="https://github.com/KernelHaven/TypeChefExtractor">TypeChefExtractor</a></th>
+    <th><a href="https://github.com/KernelHaven/TypeChef">TypeChefExtractor</a></th>
     <td align="center">&#9899;</td>
     <td align="center"></td>
     <td align="center"></td>
@@ -145,7 +149,7 @@ The following list provides an overview about required and optional plug-in comb
   </tr>
   <tr>
     <!-- srcMLExtractor -->
-    <th><a href="https://github.com/KernelHaven/srcMLExtractor">srcMLExtractor</a></th>
+    <th><a href="https://github.com/KernelHaven/srcML">srcMLExtractor</a></th>
     <td align="center"></td>
     <td align="center"></td>
     <td align="center"></td>
@@ -162,7 +166,7 @@ The following list provides an overview about required and optional plug-in comb
   </tr>
   <tr>
     <!-- KbuildMinerExtractor -->
-    <th><a href="https://github.com/KernelHaven/KbuildMinerExtractor">KbuildMinerExtractor</a></th>
+    <th><a href="https://github.com/KernelHaven/KbuildMiner">KbuildMinerExtractor</a></th>
     <td align="center"></td>
     <td align="center"></td>
     <td align="center"></td>
@@ -178,11 +182,11 @@ The following list provides an overview about required and optional plug-in comb
     <td align="center"></td>
   </tr>
   <tr>
-    <th colspan="14">Analyses</th>
+    <th align="center" colspan="14">Analyses</th>
   </tr>
   <tr>
     <!-- UnDeadAnalyzer -->
-    <th><a href="https://github.com/KernelHaven/UnDeadAnalyzer">UnDeadAnalyzer</a></th>
+    <th><a href="https://github.com/KernelHaven/UnDead">UnDeadAnalyzer</a></th>
     <td align="center"></td>
     <td align="center">&#9786;</td>
     <td align="center"></td>
@@ -199,7 +203,7 @@ The following list provides an overview about required and optional plug-in comb
   </tr>
   <tr>
     <!-- FeatureEffectAnalyzer -->
-    <th><a href="https://github.com/KernelHaven/FeatureEffectAnalysis">FeatureEffectAnalyzer</a></th>
+    <th><a href="https://github.com/KernelHaven/FeatureEffect">FeatureEffectAnalyzer</a></th>
     <td align="center">&#9899;</td>
     <td align="center">&#9786;</td>
     <td align="center"></td>
@@ -249,8 +253,6 @@ The following list provides an overview about required and optional plug-in comb
     <td align="center">X</td>
   </tr>
 </table> 
-
-
 
 Legend:
 <pre>
