@@ -77,11 +77,11 @@ The following list provides an overview about required and optional plug-in comb
     <td align="center"></td>
   </tr>
   <tr>
-    <th colspan="14">Extractors</th>
+    <th align="center" colspan="14">Extractors</th>
   </tr>
   <tr>
     <!-- KconfigReaderExtractor -->
-    <th><a href="https://github.com/KernelHaven/KconfigReader">KconfigReaderExtractor</a></th>
+    <th><a href="https://github.com/KernelHaven/KconfigReaderExtractor">KconfigReader</a></th>
     <td align="center"></td>
     <td align="center"></td>
     <td align="center"></td>
@@ -98,7 +98,7 @@ The following list provides an overview about required and optional plug-in comb
   </tr>
   <tr>
     <!-- UndertakerExtractor -->
-    <th><a href="https://github.com/KernelHaven/Undertaker">UndertakerExtractor</a></th>
+    <th><a href="https://github.com/KernelHaven/UndertakerExtractor">Undertaker</a></th>
     <td align="center"></td>
     <td align="center"></td>
     <td align="center"></td>
@@ -115,7 +115,7 @@ The following list provides an overview about required and optional plug-in comb
   </tr>
   <tr>
     <!-- CodeBlockExtractor -->
-    <th><a href="https://github.com/KernelHaven/CodeBlock">CodeBlockExtractor</a></th>
+    <th><a href="https://github.com/KernelHaven/CodeBlockExtractor">CodeBlock</a></th>
     <td align="center"></td>
     <td align="center"></td>
     <td align="center"></td>
@@ -132,7 +132,7 @@ The following list provides an overview about required and optional plug-in comb
   </tr>
   <tr>
     <!-- TypeChefExtractor -->
-    <th><a href="https://github.com/KernelHaven/TypeChef">TypeChefExtractor</a></th>
+    <th><a href="https://github.com/KernelHaven/TypeChefExtractor">TypeChef</a></th>
     <td align="center">&#9899;</td>
     <td align="center"></td>
     <td align="center"></td>
@@ -149,7 +149,7 @@ The following list provides an overview about required and optional plug-in comb
   </tr>
   <tr>
     <!-- srcMLExtractor -->
-    <th><a href="https://github.com/KernelHaven/srcML">srcMLExtractor</a></th>
+    <th><a href="https://github.com/KernelHaven/srcMLExtractor">srcML</a></th>
     <td align="center"></td>
     <td align="center"></td>
     <td align="center"></td>
@@ -166,7 +166,7 @@ The following list provides an overview about required and optional plug-in comb
   </tr>
   <tr>
     <!-- KbuildMinerExtractor -->
-    <th><a href="https://github.com/KernelHaven/KbuildMiner">KbuildMinerExtractor</a></th>
+    <th><a href="https://github.com/KernelHaven/KbuildMinerExtractor">KbuildMiner</a></th>
     <td align="center"></td>
     <td align="center"></td>
     <td align="center"></td>
