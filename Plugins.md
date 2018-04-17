@@ -186,12 +186,12 @@ The following list provides an overview about required and optional plug-in comb
     <td align="center"></td>
     <td align="center">&#9786;</td>
     <td align="center"></td>
-    <td align="center"></td>
+    <td align="center">&#9899;</td>
     <td align="center">&#9899;<sup>1</sup></td>
     <td align="center">&#9899;<sup>1, &#9786;</sup></td>
     <td align="center">&#9899;<sup>1</sup></td>
     <td align="center">&#9899;<sup>1</sup></td>
-    <td align="center"></td>
+    <td align="center">&#9786;</td>
     <td align="center">X</td>
     <td align="center"></td>
     <td align="center"></td>
