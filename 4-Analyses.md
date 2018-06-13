@@ -110,7 +110,7 @@ analysis.pss_mapper.variable_regex = CONFIG_.*
 
 **Configuration**
 
-There are no special configuration options for this analysis. However, the required ProblemSolutionSpaceMapperAnalysis plug-in requires a particualr configuration option.
+There are no special configuration options for this analysis. However, the required ProblemSolutionSpaceMapperAnalysis plug-in requires a particular configuration option.
 
 ### 4.5 ProblemSolutionSpaceDivergenceCorrectorAnalysis
 Analysis for providing (proposals for) corrections for unintended divergences between problem and solution space artifacts.
@@ -139,4 +139,4 @@ analysis.pss_mapper.variable_regex = CONFIG_.*
 
 **Configuration**
 
-There are no special configuration options for this analysis. However, the required ProblemSolutionSpaceMapperAnalysis plug-in requires a particualr configuration option.
+There are no special configuration options for this analysis. However, the required ProblemSolutionSpaceMapperAnalysis plug-in requires a particular configuration option.
