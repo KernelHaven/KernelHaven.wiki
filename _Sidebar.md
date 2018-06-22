@@ -2,7 +2,7 @@
 * [User Documentation](User-Documentation)
   * [Concept](Concept)
   * [Setup and Execution](Setup-and-Execution)
-  * [Extractors](3-Extractors)
+  * [Extractors](Extractors)
     * [Variability Model Extractors](Variability-Model-Extractors)
     * [Build Model Extractors](Build-Model-Extractors)
     * [Code Extractors](Code-Model-Extractors)
