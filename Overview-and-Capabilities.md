@@ -115,7 +115,7 @@ some.package.Class1
 some.other.package.Class2
 ```
 
-Each of these classes is loaded via `Class.forName()`. This means, that the static block of that class is executed. If the class has a `public static void initialize()` method, then this is called, too (side note: the `StaticClassLoader` does not check that the `initialize()` method of a class is only called once; it may be called multiple times if for some reason the `StaticClassLoader` is executed more than once. All classes initialized this way should make sure that they can handle this).
+Each of these classes is loaded via `Class.forName()`. This means, that the static block of that class is executed. Additionally, the `public static void initialize(@NonNull Configuration config)` method of this class is called with the KernelHaven configuration. If no such method exists, a warning is printed to the log file. For robustness reasons, all classes initialized this way should be able to handle the case that the `initialize` method is called multiple times (for example, this can happen in test cases).
 
 ### Miscellaneous
 
